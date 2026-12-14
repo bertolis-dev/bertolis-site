@@ -23,7 +23,7 @@
 <meta name="twitter:description" content="Bertolis accompagne les entreprises et les associations sur leurs démarches administratives courantes : suivi de dossiers, déclarations, gestion documentaire.">
 <meta name="twitter:image" content="https://www.bertolis.fr/assets/og-image.jpg">
 <link rel="stylesheet" href="css/fonts.css?v=1">
-<link rel="stylesheet" href="css/style.css?v=14">
+<link rel="stylesheet" href="css/style.css?v=15">
 </head>
 <body>
 
@@ -76,16 +76,15 @@
           <a href="realisations.html" class="btn btn--outline-cream">Voir nos réalisations</a>
         </div>
       </div>
-      <div class="hero__visual" aria-hidden="true">
-        <svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" fill="none">
-          <rect x="120" y="60" width="160" height="400" rx="3" stroke="rgba(44,62,87,0.22)"/>
-          <rect x="150" y="30" width="100" height="50" rx="6" stroke="rgba(44,62,87,0.22)"/>
-          <line x1="150" y1="150" x2="250" y2="150" stroke="#a9812f" stroke-width="1.3"/>
-          <line x1="150" y1="195" x2="250" y2="195" stroke="#a9812f" stroke-width="1.3"/>
-          <line x1="150" y1="240" x2="220" y2="240" stroke="#a9812f" stroke-width="1.3"/>
-          <path d="M148 320l20 20 40-44" stroke="#a9812f" stroke-width="1.6" fill="none"/>
-        </svg>
-      </div>
+      <aside class="hero-panel" aria-label="Ce que nous couvrons">
+        <p class="hero-panel__title">Ce que nous couvrons</p>
+        <ul class="hero-panel__list">
+          <li><span class="hero-panel__num">01</span><span>Structuration des process administratifs</span></li>
+          <li><span class="hero-panel__num">02</span><span>Suivi des dossiers en cours</span></li>
+          <li><span class="hero-panel__num">03</span><span>Appui ponctuel</span></li>
+          <li><span class="hero-panel__num">04</span><span>Appui récurrent</span></li>
+        </ul>
+      </aside>
     </div>
   </section>
 
@@ -97,19 +96,19 @@
     <div class="check-list">
       <div class="check-item">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l5 5L20 6"/></svg>
-        <p><strong>Structuration des process administratifs</strong> : mise en place de méthodes et d'outils simples pour fiabiliser vos démarches récurrentes.</p>
+        <p><strong class="ci-title">Structuration des process administratifs</strong>mise en place de méthodes et d'outils simples pour fiabiliser vos démarches récurrentes.</p>
       </div>
       <div class="check-item">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l5 5L20 6"/></svg>
-        <p><strong>Suivi des dossiers en cours</strong>, avec des échéances identifiées et un point de contact unique sur chaque sujet.</p>
+        <p><strong class="ci-title">Suivi des dossiers en cours</strong>, avec des échéances identifiées et un point de contact unique sur chaque sujet.</p>
       </div>
       <div class="check-item">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l5 5L20 6"/></svg>
-        <p><strong>Appui ponctuel</strong> sur un sujet précis, sans engagement dans la durée, lorsque vous avez simplement besoin d'un coup de main ciblé.</p>
+        <p><strong class="ci-title">Appui ponctuel</strong>sur un sujet précis, sans engagement dans la durée, lorsque vous avez simplement besoin d'un coup de main ciblé.</p>
       </div>
       <div class="check-item">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l5 5L20 6"/></svg>
-        <p><strong>Appui récurrent</strong>, intégré à votre organisation, pour les tâches administratives qui reviennent chaque mois ou chaque trimestre, sous contrat annuel si besoin.</p>
+        <p><strong class="ci-title">Appui récurrent</strong>, intégré à votre organisation, pour les tâches administratives qui reviennent chaque mois ou chaque trimestre, sous contrat annuel si besoin.</p>
       </div>
     </div>
   </section>
@@ -132,9 +131,11 @@
       <p class="eyebrow">Budget</p>
       <h2>Un forfait mensuel, ou du ponctuel.</h2>
     </div>
-    <p style="font-size:16px; line-height:1.8; color:rgba(44,62,87,0.82); max-width:66ch;">Pour un besoin récurrent, l'accompagnement est assuré au forfait mensuel, <strong>à partir de 175 € par mois</strong>. Le volume est défini avec vous au départ et ajusté si votre activité évolue.</p>
-    <p style="font-size:16px; line-height:1.8; color:rgba(44,62,87,0.82); max-width:66ch;">Pour un besoin ponctuel, l'intervention est facturée <strong>70 € de l'heure</strong>, avec un minimum de deux heures.</p>
-    <p style="font-size:16px; line-height:1.8; color:rgba(44,62,87,0.82); max-width:66ch;">Dans les deux cas, pas d'engagement de durée imposé : le contrat annuel existe si vous le souhaitez, il n'est pas la condition pour démarrer.</p>
+    <div class="plans plans--two">
+      <div class="plan"><h3>Forfait mensuel</h3><p class="plan__price"><span class="plan__from">à partir de</span>175 € <small>par mois</small></p><p class="plan__lead">Pour un besoin récurrent</p><p class="plan__body">L’accompagnement est assuré au forfait mensuel. Le volume est défini avec vous au départ et ajusté si votre activité évolue.</p></div>
+      <div class="plan"><h3>Intervention ponctuelle</h3><p class="plan__price">70 € <small>de l’heure</small></p><p class="plan__lead">Pour un besoin ponctuel</p><p class="plan__body">L’intervention est facturée à l’heure, avec un minimum de deux heures.</p></div>
+    </div>
+    <p class="price-note">Dans les deux cas, pas d'engagement de durée imposé : le contrat annuel existe si vous le souhaitez, il n'est pas la condition pour démarrer.</p>
     <p style="font-size:13px; color:rgba(44,62,87,0.6); margin-top:10px;">Tarifs nets, TVA non applicable, article 293 B du CGI. Révision annuelle sur l'indice Syntec pour les contrats à l'année.</p>
   </section>
 
@@ -191,6 +192,6 @@
   </div>
 </footer>
 
-<script src="js/main.js?v=14"></script>
+<script src="js/main.js?v=15"></script>
 </body>
 </html>

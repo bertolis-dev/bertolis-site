@@ -23,7 +23,7 @@
 <meta name="twitter:description" content="Des applications métier en production chez nos clients : distribution vidéo, coordination SPS, club associatif, et notre propre solution Nexus RH.">
 <meta name="twitter:image" content="https://www.bertolis.fr/assets/og-image.jpg">
 <link rel="stylesheet" href="css/fonts.css?v=1">
-<link rel="stylesheet" href="css/style.css?v=14">
+<link rel="stylesheet" href="css/style.css?v=15">
 </head>
 <body>
 
@@ -66,10 +66,21 @@
 <main id="main">
 
   <section class="hero-band">
-    <div class="container band band--tight">
+    <div class="container hero">
+      <div>
       <p class="eyebrow eyebrow--on-dark">Réalisations</p>
-      <h1 style="font-size:clamp(32px,4.4vw,46px); max-width:20ch; margin-bottom:20px; color:var(--cream);">Des applications en production, chez des clients réels.</h1>
-      <p style="font-size:17px; line-height:1.75; color:rgba(250,248,243,0.78); max-width:62ch;">Une PME de distribution, un bureau d'études, une association de bénévoles : des contextes différents, la même méthode. Voici quatre cas, avec ce qui a été construit et ce qui reste en production aujourd'hui.</p>
+      <h1>Des applications en production, chez des clients réels.</h1>
+      <p class="hero__intro">Une PME de distribution, un bureau d'études, une association de bénévoles : des contextes différents, la même méthode. Voici trois cas clients et nos deux produits, avec ce qui a été construit et ce qui reste en production aujourd'hui.</p>
+    </div>
+      <aside class="hero-panel" aria-label="Au sommaire">
+        <p class="hero-panel__title">Au sommaire</p>
+        <ul class="hero-panel__list">
+          <li><span class="hero-panel__num">01</span><a href="#seven-sept">Seven Sept</a></li>
+          <li><span class="hero-panel__num">02</span><a href="#ag-prevention">AG Prévention</a></li>
+          <li><span class="hero-panel__num">03</span><a href="#tortues-geantes">Les Tortues Géantes</a></li>
+          <li><span class="hero-panel__num">04</span><a href="#nexus-rh">Nexus RH et Nexus Gestion</a></li>
+        </ul>
+      </aside>
     </div>
   </section>
 
@@ -80,31 +91,31 @@
     <div class="check-list">
       <div class="check-item">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l5 5L20 6"/></svg>
-        <p><strong>Portail S7</strong> : portail interne de pilotage commercial, avec suivi des ventes multi-enseignes, gestion des commandes et de la facturation, et un référentiel des tiers rapproché avec Sage.</p>
+        <p><strong class="ci-title">Portail S7</strong>portail interne de pilotage commercial, avec suivi des ventes multi-enseignes, gestion des commandes et de la facturation, et un référentiel des tiers rapproché avec Sage.</p>
       </div>
       <div class="check-item">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l5 5L20 6"/></svg>
-        <p><strong>Hub Logistique</strong> : suivi du stock et des emplacements, échanges automatisés avec le prestataire logistique, et gestion de la grille tarifaire.</p>
+        <p><strong class="ci-title">Hub Logistique</strong>suivi du stock et des emplacements, échanges automatisés avec le prestataire logistique, et gestion de la grille tarifaire.</p>
       </div>
       <div class="check-item">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l5 5L20 6"/></svg>
-        <p><strong>Vidéo S7</strong> : gestion des éditeurs (contrats, déclaratifs, déclarations CNC et SACEM/SDRM) et simulateur de rentabilité par titre.</p>
+        <p><strong class="ci-title">Vidéo S7</strong>gestion des éditeurs (contrats, déclaratifs, déclarations CNC et SACEM/SDRM) et simulateur de rentabilité par titre.</p>
       </div>
       <div class="check-item">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l5 5L20 6"/></svg>
-        <p><strong>Finance S7</strong> : rapprochement des paiements Amazon et génération automatique des écritures comptables pour Sage.</p>
+        <p><strong class="ci-title">Finance S7</strong>rapprochement des paiements Amazon et génération automatique des écritures comptables pour Sage.</p>
       </div>
       <div class="check-item">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l5 5L20 6"/></svg>
-        <p><strong>Console S7</strong> : automatisation des tâches quotidiennes (extractions, relevés bancaires, clôture mensuelle, mise à jour du stock).</p>
+        <p><strong class="ci-title">Console S7</strong>automatisation des tâches quotidiennes (extractions, relevés bancaires, clôture mensuelle, mise à jour du stock).</p>
       </div>
       <div class="check-item">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l5 5L20 6"/></svg>
-        <p><strong>Tour de Contrôle S7</strong> : supervision transverse de l'ensemble des outils, avec suivi des demandes utilisateurs et de la santé des intégrations et des traitements planifiés.</p>
+        <p><strong class="ci-title">Tour de Contrôle S7</strong>supervision transverse de l'ensemble des outils, avec suivi des demandes utilisateurs et de la santé des intégrations et des traitements planifiés.</p>
       </div>
       <div class="check-item">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l5 5L20 6"/></svg>
-        <p><strong>Pilotage S7</strong> : application mobile pour consulter le chiffre d'affaires et les ventes en déplacement.</p>
+        <p><strong class="ci-title">Pilotage S7</strong>application mobile pour consulter le chiffre d'affaires et les ventes en déplacement.</p>
       </div>
     </div>
 
@@ -133,15 +144,15 @@
       <div class="check-list">
         <div class="check-item">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l5 5L20 6"/></svg>
-          <p><strong>AG-Connect</strong> : application métier en production sur Microsoft Azure, pour la gestion des affaires, la base tiers, les devis, le registre journal et le plan de charge. Intégrée à SharePoint, Pennylane, Sage et Qonto.</p>
+          <p><strong class="ci-title">AG-Connect</strong>application métier en production sur Microsoft Azure, pour la gestion des affaires, la base tiers, les devis, le registre journal et le plan de charge. Intégrée à SharePoint, Pennylane, Sage et Qonto.</p>
         </div>
         <div class="check-item">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l5 5L20 6"/></svg>
-          <p><strong>AG Mobile</strong> : application mobile pensée pour un usage sur chantier, utilisable hors connexion.</p>
+          <p><strong class="ci-title">AG Mobile</strong>application mobile pensée pour un usage sur chantier, utilisable hors connexion.</p>
         </div>
         <div class="check-item">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l5 5L20 6"/></svg>
-          <p><strong>Assistance administrative et financière</strong>, sous contrat annuel.</p>
+          <p><strong class="ci-title">Assistance administrative et financière</strong>, sous contrat annuel.</p>
         </div>
       </div>
 
@@ -170,11 +181,11 @@
     <div class="check-list">
       <div class="check-item">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l5 5L20 6"/></svg>
-        <p><strong>TG-Dive</strong> : application mobile installable réservée aux membres, avec un annuaire des adhérents (fusion automatique des exports fédéraux FFESSM et VP Dive), des alertes sur les certificats médicaux arrivant à échéance, des fiches de sécurité de sortie avec contrôle automatique de la cohérence des palanquées au regard du Code du sport, et une veille réglementaire fédérale intégrée.</p>
+        <p><strong class="ci-title">TG-Dive</strong>application mobile installable réservée aux membres, avec un annuaire des adhérents (fusion automatique des exports fédéraux FFESSM et VP Dive), des alertes sur les certificats médicaux arrivant à échéance, des fiches de sécurité de sortie avec contrôle automatique de la cohérence des palanquées au regard du Code du sport, et une veille réglementaire fédérale intégrée.</p>
       </div>
       <div class="check-item">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l5 5L20 6"/></svg>
-        <p><strong>Site public du club</strong> et espace membre en ligne, avec inscription et renouvellement d'adhésion dématérialisés.</p>
+        <p><strong class="ci-title">Site public du club</strong>et espace membre en ligne, avec inscription et renouvellement d'adhésion dématérialisés.</p>
       </div>
       <div class="check-item">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l5 5L20 6"/></svg>
@@ -284,6 +295,6 @@
   </div>
 </footer>
 
-<script src="js/main.js?v=14"></script>
+<script src="js/main.js?v=15"></script>
 </body>
 </html>
