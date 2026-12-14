@@ -1122,3 +1122,52 @@ figure { margin: 0; }
 .plans--feature .plan:first-child, .plans.plans--hub .plan:first-child { border-color: var(--gold); box-shadow: 0 0 0 1px var(--gold), 0 18px 40px rgba(14,26,51,0.1); }
 @media (max-width: 980px) { .plans--two { grid-template-columns: 1fr; } }
 .plan__from { display: block; font-family: var(--font-body); font-size: 13px; font-weight: 500; letter-spacing: 0.04em; color: rgba(44, 62, 87, 0.6); margin-bottom: 2px; }
+
+/* ==========================================================================
+   v16 : moins de « effets », plus d'artisanat : aplats, ombres décalées, illustrations
+   ========================================================================== */
+/* on retire halos, grille, verre dépoli, inclinaison 3D, dégradés brillants */
+.hero-band { background: linear-gradient(180deg, #1c2740 0%, #19233b 100%); }
+.hero-band::after { display: none; }
+.site-header { background: var(--cream); backdrop-filter: none; -webkit-backdrop-filter: none; box-shadow: none; }
+.btn--gold, .btn--gold:hover { background: var(--gold); }
+.btn--gold:hover { background: var(--gold-light); }
+.feature-card::before, .card::before { display: none; }
+.product-card__shot { background: var(--marine-dark); }
+.hero__visual--screenshot, .hero__visual--screenshot:hover { transform: none; box-shadow: 10px 10px 0 rgba(216, 181, 105, 0.45), 0 0 0 1px rgba(250,248,243,0.14); }
+.montage__shot { box-shadow: 8px 8px 0 rgba(216, 181, 105, 0.4), 0 0 0 1px rgba(250,248,243,0.14); }
+.hero__montage:hover .montage__shot--back, .hero__montage:hover .montage__shot--front { transform: none; }
+
+/* illustration de héros : feuille de papier légèrement posée de travers */
+.hero__art {
+  margin: 0;
+  background: var(--cream);
+  border-radius: 14px;
+  padding: 22px 22px 14px;
+  box-shadow: 10px 10px 0 rgba(216, 181, 105, 0.45);
+  transform: rotate(1.2deg);
+  max-width: 520px;
+  justify-self: center;
+  width: 100%;
+}
+.hero__art img { width: 100%; height: auto; display: block; }
+
+/* panneau "au sommaire" : papier plutôt que verre */
+.hero-panel { background: var(--cream); backdrop-filter: none; -webkit-backdrop-filter: none; border: 1px solid var(--line-gold); box-shadow: 10px 10px 0 rgba(216, 181, 105, 0.45); transform: rotate(-1deg); }
+.hero-panel::before { background: var(--gold); height: 4px; left: 0; right: 0; border-radius: 14px 14px 0 0; }
+.hero-panel__title { color: var(--gold-dark); }
+.hero-panel__list li { color: var(--marine); border-bottom-color: var(--line); }
+.hero-panel__num { color: var(--gold-dark); }
+.hero-panel__list a:hover { border-color: var(--gold-dark); }
+
+/* vignettes des étapes et des métiers */
+.step__art { height: 84px; width: auto; margin-bottom: 18px; }
+.two-up__art { margin: -32px -30px 24px; background: var(--gold-pale); border-bottom: 1px solid var(--line-gold); border-radius: var(--radius-lg) var(--radius-lg) 0 0; padding: 14px 0 0; text-align: center; }
+.two-up__art img { height: 190px; width: auto; margin: 0 auto; }
+.two-up__item { overflow: hidden; }
+
+@media (max-width: 980px) {
+  .hero__art, .hero-panel { transform: none; max-width: 440px; }
+  .hero__art { order: -1; }
+  .hero__visual--screenshot, .hero__visual--screenshot:hover { box-shadow: 6px 6px 0 rgba(216, 181, 105, 0.45); }
+}
