@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bertolis — Nexus Gestion : Sécurité bancaire</title>
+<meta name="description" content="Double authentification obligatoire, écritures validées infalsifiables et journal d’audit.">
+<link rel="icon" type="image/png" href="assets/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta name="theme-color" content="#2c3e57">
+<link rel="canonical" href="https://www.bertolis.fr/nexus-gestion-securite.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Bertolis">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Bertolis — Nexus Gestion : Sécurité bancaire">
+<meta property="og:description" content="Double authentification obligatoire, écritures validées infalsifiables et journal d’audit.">
+<meta property="og:url" content="https://www.bertolis.fr/nexus-gestion-securite.html">
+<meta property="og:image" content="https://www.bertolis.fr/assets/gestion/connexion.webp">
+<meta property="og:image:width" content="1440">
+<meta property="og:image:height" content="900">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Bertolis — Nexus Gestion : Sécurité bancaire">
+<meta name="twitter:description" content="Double authentification obligatoire, écritures validées infalsifiables et journal d’audit.">
+<meta name="twitter:image" content="https://www.bertolis.fr/assets/gestion/connexion.webp">
+<link rel="stylesheet" href="css/fonts.css?v=1">
+<link rel="stylesheet" href="css/style.css?v=14">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Aller au contenu</a>
+
+<header class="site-header">
+  <div class="container">
+    <a href="index.html" class="logo-slot" aria-label="Bertolis — accueil">
+      <img src="assets/icon-mark.png" alt="" width="64" height="49"><span class="logo-wordmark"><span class="logo-wordmark__b">B</span>ERTOLIS</span>
+    </a>
+    <nav class="main-nav" aria-label="Navigation principale">
+      <ul class="main-nav__links">
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="bertolis.html">Bertolis</a></li>
+        <li><a href="realisations.html">Réalisations</a></li>
+        <li><a href="nexus-rh.html">Nexus RH</a></li>
+        <li><a href="nexus-gestion.html" aria-current="page">Nexus Gestion</a></li>
+      </ul>
+      <a href="contact.html" class="btn btn--gold nav-cta">Contact</a>
+    </nav>
+    <button class="hamburger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="mobile-nav">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<nav id="mobile-nav" class="mobile-nav" aria-label="Navigation mobile">
+  <div class="container">
+    <ul>
+      <li><a href="index.html">Accueil</a></li>
+      <li><a href="bertolis.html">Bertolis</a></li>
+      <li><a href="realisations.html">Réalisations</a></li>
+      <li><a href="nexus-rh.html">Nexus RH</a></li>
+      <li><a href="nexus-gestion.html" aria-current="page">Nexus Gestion</a></li>
+    </ul>
+    <a href="contact.html" class="btn btn--gold">Contact</a>
+  </div>
+</nav>
+
+<main id="main">
+
+  <section class="hero-band">
+    <div class="container hero">
+      <div>
+        <p class="eyebrow eyebrow--on-dark">Nexus Gestion</p>
+        <h1>Sécurité bancaire</h1>
+        <p class="hero__intro">Votre comptabilité contient ce que votre entreprise a de plus sensible. Nexus la protège comme une banque protège un compte : double authentification pour tous, isolement strict entre entreprises et écritures impossibles à falsifier.</p>
+        <div class="btn-row">
+          <a href="nexus-gestion.html" class="btn btn--outline-cream">&larr; Toutes les fonctionnalités</a>
+          <a href="https://bertolis-dev.github.io/nexus-gestion/app/" target="_blank" rel="noopener" class="btn btn--gold">Voir Nexus Gestion &#8599;</a>
+        </div>
+      </div>
+      <figure class="hero__visual hero__visual--screenshot">
+        <div class="browser-chrome__bar" aria-hidden="true"><span class="browser-chrome__dot browser-chrome__dot--red"></span><span class="browser-chrome__dot browser-chrome__dot--yellow"></span><span class="browser-chrome__dot browser-chrome__dot--green"></span></div>
+        <img src="assets/gestion/connexion.webp" alt="Écran de connexion de Nexus Gestion" width="1440" height="900">
+        <figcaption class="screenshot-caption screenshot-caption--in">La connexion : e-mail et mot de passe, puis un code à usage unique généré par votre téléphone, à chaque connexion.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="container band band--tight">
+    <div class="band-head band-head--wide">
+      <p class="eyebrow">En pratique</p>
+      <h2>Ce que Nexus Gestion fait pour vous</h2>
+    </div>
+    <div class="card-grid">
+      <div class="card"><h3>Double authentification obligatoire</h3><p>En plus du mot de passe, un code à six chiffres généré par une application sur votre téléphone (Google Authenticator, Microsoft Authenticator…) est demandé. Sans ce code, les données restent inaccessibles, même avec le bon mot de passe.</p></div>
+      <div class="card"><h3>Une entreprise ne voit jamais les données d’une autre</h3><p>L’isolement est appliqué directement par la base de données, pour chaque ligne et chaque fichier, et non seulement par l’affichage. Même une erreur dans l’application ne pourrait pas exposer les données d’une autre entreprise.</p></div>
+      <div class="card"><h3>Écritures infalsifiables</h3><p>Une écriture validée ne peut plus être modifiée ni supprimée : la base de données le refuse. Les corrections passent par une contre-passation visible, comme l’exige la loi.</p></div>
+      <div class="card"><h3>Journal d’audit</h3><p>Chaque création, validation ou correction est enregistrée avec son auteur et sa date dans un journal auquel on peut seulement ajouter des lignes, jamais en retirer.</p></div>
+      <div class="card"><h3>Accès par rôle</h3><p>Invitez votre expert-comptable ou un associé avec le rôle adapté. Chacun a son propre compte et sa propre double authentification ; les actions sensibles, comme la clôture d’une société, sont réservées au bon rôle.</p></div>
+      <div class="card"><h3>Vos données vous appartiennent</h3><p>Téléchargez à tout moment une copie complète de vos données, ainsi que le FEC et les exports Excel. Rien ne vous retient.</p></div>
+    </div>
+  </section>
+
+  <section class="band band--gold-pale">
+    <div class="container">
+      <div class="band-head band-head--wide">
+        <p class="eyebrow">En images</p>
+        <h2>L'écran, tel que vous le verrez</h2>
+      </div>
+      <div class="gallery">
+        <figure class="gallery__item">
+          <div class="detail-shot"><div class="browser-chrome__bar" aria-hidden="true"><span class="browser-chrome__dot browser-chrome__dot--red"></span><span class="browser-chrome__dot browser-chrome__dot--yellow"></span><span class="browser-chrome__dot browser-chrome__dot--green"></span></div><img src="assets/gestion/fec.webp" alt="Validation des écritures et verrouillage de la période" width="1440" height="900" loading="lazy"></div>
+          <figcaption class="screenshot-caption">Les écritures validées sont numérotées et verrouillées : aucune modification possible, la base de données le refuse.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="band band--marine">
+    <div class="container">
+      <p class="eyebrow eyebrow--on-dark">Comment s'y prendre</p>
+      <h2 style="max-width:24ch; margin-bottom:40px;">4 étapes, pas une de plus.</h2>
+      <ol class="step-list">
+        <li><span class="step-list__num">01</span><p>À l’inscription, créez votre mot de passe et confirmez votre adresse e-mail.</p></li>
+        <li><span class="step-list__num">02</span><p>Scannez le QR code affiché avec une application d’authentification sur votre téléphone.</p></li>
+        <li><span class="step-list__num">03</span><p>À chaque connexion, saisissez votre mot de passe puis le code à six chiffres du moment.</p></li>
+        <li><span class="step-list__num">04</span><p>Invitez votre expert-comptable depuis les paramètres : il suit le même parcours de son côté.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="container band band--tight">
+    <div class="band-head band-head--wide">
+      <p class="eyebrow">Pour qui</p>
+      <h2>Des cas d'usage concrets</h2>
+    </div>
+    <div class="card-grid">
+      <div class="card"><h3>Dirigeants</h3><p>La tranquillité de savoir que personne d’autre ne peut accéder à vos comptes.</p></div>
+      <div class="card"><h3>Experts-comptables</h3><p>Un accès individuel et traçable aux dossiers de leurs clients.</p></div>
+      <div class="card"><h3>Associés</h3><p>Des droits adaptés à chacun, avec une trace de toutes les opérations.</p></div>
+    </div>
+  </section>
+
+  <section class="band band--gold-pale">
+    <div class="container">
+      <div class="band-head"><p class="eyebrow">Questions fréquentes</p></div>
+      <div class="faq-list">
+      <details class="faq-item"><summary>Que se passe-t-il si je perds mon téléphone ?</summary><p>Contactez-nous depuis l’adresse e-mail de votre compte : après vérification de votre identité, nous réinitialisons votre double authentification pour que vous puissiez la reconfigurer.</p></details>
+      <details class="faq-item"><summary>Pourquoi la double authentification est-elle obligatoire ?</summary><p>Parce qu’un mot de passe seul se vole facilement (hameçonnage, fuite d’un autre site). Pour des données comptables et bancaires, c’est le minimum que nous jugeons acceptable.</p></details>
+      <details class="faq-item"><summary>L’équipe de Nexus peut-elle voir mes données ?</summary><p>Les accès techniques sont strictement limités à la maintenance et à l’assistance que vous demandez. Vos données ne sont jamais vendues ni utilisées à d’autres fins.</p></details>
+    </div>
+    </div>
+  </section>
+
+  <section class="container band band--tight">
+    <div class="band-head band-head--wide">
+      <p class="eyebrow">À voir aussi</p>
+    </div>
+    <div class="feature-grid">
+      <a href="nexus-gestion-compta.html" class="feature-card">
+        <div class="feature-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><line x1="4" y1="20" x2="20" y2="20"/><rect x="6" y="12" width="3" height="8"/><rect x="11" y="8" width="3" height="12"/><rect x="16" y="4" width="3" height="16"/></svg></div>
+        <h3>Comptabilité complète et FEC</h3>
+        <p>Balance, grand livre, journaux et fichier FEC pour votre expert-comptable, sans ressaisie. La partie double tourne en arrière-plan.</p>
+        <span class="link-arrow">En savoir plus <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a>
+      <a href="nexus-gestion-cloture.html" class="feature-card">
+        <div class="feature-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></div>
+        <h3>Clôture annuelle et bilan</h3>
+        <p>Check-list de fin d’année, écritures d’inventaire, impôt sur les sociétés, bilan et compte de résultat, puis ouverture de l’exercice suivant.</p>
+        <span class="link-arrow">En savoir plus <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a>
+      <a href="nexus-gestion-banque.html" class="feature-card">
+        <div class="feature-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"/><line x1="2" y1="10" x2="22" y2="10"/><line x1="6" y1="15" x2="10" y2="15"/></svg></div>
+        <h3>Banque rapprochée automatiquement</h3>
+        <p>Importez votre relevé : chaque virement est associé à sa facture (montant, numéro, nom du client), les paiements groupés et partiels compris.</p>
+        <span class="link-arrow">En savoir plus <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a>
+    </div>
+  </section>
+
+  <section class="band band--marine-darker cta-band">
+    <div class="container">
+      <div>
+        <h2>Une question sur cette fonctionnalité ?</h2>
+      </div>
+      <a href="contact.html" class="btn btn--gold">Nous en parler</a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-top">
+      <div>
+        <span class="logo-wordmark logo-wordmark--footer"><span class="logo-wordmark__b">B</span>ERTOLIS</span>
+        <p class="footer-tagline">Applications métier sur mesure et assistance administrative, pour les entreprises et les associations sans service informatique interne.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="bertolis.html">Bertolis</a></li>
+          <li><a href="realisations.html">Réalisations</a></li>
+          <li><a href="nexus-rh.html">Nexus RH</a></li>
+          <li><a href="nexus-gestion.html">Nexus Gestion</a></li>
+          <li><a href="a-propos.html">À propos</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Nos produits</h4>
+        <ul>
+          <li><a href="https://www.nexus-rh.com" target="_blank" rel="noopener">Nexus RH ↗</a></li>
+          <li><a href="https://bertolis-dev.github.io/nexus-gestion/app/" target="_blank" rel="noopener">Nexus Gestion ↗</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Nos métiers</h4>
+        <ul>
+          <li><a href="developpement-sur-mesure.html">Développement sur mesure</a></li>
+          <li><a href="assistance-administrative.html">Assistance administrative</a></li>
+          <li><a href="formation.html">Formation</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span data-year>2026</span> Bertolis — Tous droits réservés.</span>
+      <span><a href="mentions-legales.html">Mentions légales</a></span>
+      <span><a href="https://www.linkedin.com/company/111608362/" target="_blank" rel="noopener">LinkedIn ↗</a></span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js?v=14"></script>
+</body>
+</html>

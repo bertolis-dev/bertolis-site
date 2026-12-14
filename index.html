@@ -42,7 +42,7 @@
 }
 </script>
 <link rel="stylesheet" href="css/fonts.css?v=1">
-<link rel="stylesheet" href="css/style.css?v=13">
+<link rel="stylesheet" href="css/style.css?v=14">
 </head>
 <body>
 
@@ -51,7 +51,7 @@
 <header class="site-header">
   <div class="container">
     <a href="index.html" class="logo-slot" aria-label="Bertolis — accueil">
-      <img src="assets/logo.png" alt="Bertolis">
+      <img src="assets/icon-mark.png" alt="" width="64" height="49"><span class="logo-wordmark"><span class="logo-wordmark__b">B</span>ERTOLIS</span>
     </a>
     <nav class="main-nav" aria-label="Navigation principale">
       <ul class="main-nav__links">
@@ -59,6 +59,7 @@
         <li><a href="bertolis.html">Bertolis</a></li>
         <li><a href="realisations.html">Réalisations</a></li>
         <li><a href="nexus-rh.html">Nexus RH</a></li>
+        <li><a href="nexus-gestion.html">Nexus Gestion</a></li>
       </ul>
       <a href="contact.html" class="btn btn--gold nav-cta">Contact</a>
     </nav>
@@ -75,6 +76,7 @@
       <li><a href="bertolis.html">Bertolis</a></li>
       <li><a href="realisations.html">Réalisations</a></li>
       <li><a href="nexus-rh.html">Nexus RH</a></li>
+      <li><a href="nexus-gestion.html">Nexus Gestion</a></li>
     </ul>
     <a href="contact.html" class="btn btn--gold">Contact</a>
   </div>
@@ -93,24 +95,15 @@
           <a href="contact.html" class="btn btn--outline-cream">Nous contacter</a>
         </div>
       </div>
-      <div class="hero__visual" aria-hidden="true">
-        <svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" fill="none">
-          <rect x="40" y="60" width="320" height="380" stroke="rgba(44,62,87,0.22)"/>
-          <line x1="40" y1="160" x2="360" y2="160" stroke="rgba(44,62,87,0.22)"/>
-          <line x1="40" y1="260" x2="360" y2="260" stroke="rgba(44,62,87,0.22)"/>
-          <line x1="40" y1="360" x2="360" y2="360" stroke="rgba(44,62,87,0.22)"/>
-          <line x1="140" y1="60" x2="140" y2="440" stroke="rgba(44,62,87,0.22)"/>
-          <line x1="260" y1="60" x2="260" y2="440" stroke="rgba(44,62,87,0.12)"/>
-          <line x1="140" y1="160" x2="260" y2="260" stroke="#a9812f" stroke-width="1.3"/>
-          <line x1="260" y1="260" x2="140" y2="360" stroke="#a9812f" stroke-width="1.3"/>
-          <circle cx="140" cy="160" r="14" stroke="#a9812f" stroke-width="1"/>
-          <circle cx="260" cy="260" r="14" stroke="#a9812f" stroke-width="1"/>
-          <circle cx="140" cy="360" r="14" stroke="#a9812f" stroke-width="1"/>
-          <circle cx="140" cy="160" r="4" fill="#a9812f"/>
-          <circle cx="260" cy="260" r="4" fill="#a9812f"/>
-          <circle cx="140" cy="360" r="4" fill="#a9812f"/>
-          <circle cx="360" cy="160" r="3" fill="#a9812f" opacity="0.6"/>
-        </svg>
+      <div class="hero__montage">
+        <figure class="montage__shot montage__shot--back">
+          <div class="browser-chrome__bar" aria-hidden="true"><span class="browser-chrome__dot browser-chrome__dot--red"></span><span class="browser-chrome__dot browser-chrome__dot--yellow"></span><span class="browser-chrome__dot browser-chrome__dot--green"></span></div>
+          <img src="assets/nexus-screenshot.jpg" alt="Tableau de bord Nexus RH : effectif, congés, notes de frais et tickets restaurant" width="1280" height="760">
+        </figure>
+        <figure class="montage__shot montage__shot--front">
+          <div class="browser-chrome__bar" aria-hidden="true"><span class="browser-chrome__dot browser-chrome__dot--red"></span><span class="browser-chrome__dot browser-chrome__dot--yellow"></span><span class="browser-chrome__dot browser-chrome__dot--green"></span></div>
+          <img src="assets/gestion/dashboard.webp" alt="Tableau de bord Nexus Gestion : trésorerie, créances clients, liste À faire" width="1280" height="760">
+        </figure>
       </div>
     </div>
   </section>
@@ -130,33 +123,47 @@
     <div class="band-head band-head--wide">
       <p class="eyebrow">Nos réalisations</p>
       <h2>Des applications en production, chez des clients réels.</h2>
-      <p>Une PME de distribution, un bureau d'études, une association de bénévoles : des contextes différents, la même méthode.</p>
+      <p>Une PME de distribution, un bureau d'études, une association de bénévoles : des contextes différents, la même méthode. Les schémas ci-dessous illustrent le type d'application, sans reprendre les données de nos clients.</p>
     </div>
     <div class="feature-grid">
-      <a href="realisations.html#seven-sept" class="feature-card">
+      <a href="realisations.html#seven-sept" class="feature-card feature-card--thumb">
+        <div class="feature-card__thumb"><svg viewBox="0 0 320 160" role="img" aria-label="Schéma : sept applications reliées entre elles" fill="none">
+<line x1="160" y1="80" x2="160.0" y2="28.0" stroke="rgba(250,248,243,0.55)" stroke-width="1" stroke-dasharray="3 3"/><line x1="160" y1="80" x2="236.6" y2="47.6" stroke="rgba(250,248,243,0.55)" stroke-width="1" stroke-dasharray="3 3"/><line x1="160" y1="80" x2="255.5" y2="91.6" stroke="rgba(250,248,243,0.55)" stroke-width="1" stroke-dasharray="3 3"/><line x1="160" y1="80" x2="202.5" y2="126.9" stroke="rgba(250,248,243,0.55)" stroke-width="1" stroke-dasharray="3 3"/><line x1="160" y1="80" x2="117.5" y2="126.9" stroke="rgba(250,248,243,0.55)" stroke-width="1" stroke-dasharray="3 3"/><line x1="160" y1="80" x2="64.5" y2="91.6" stroke="rgba(250,248,243,0.55)" stroke-width="1" stroke-dasharray="3 3"/><line x1="160" y1="80" x2="83.4" y2="47.6" stroke="rgba(250,248,243,0.55)" stroke-width="1" stroke-dasharray="3 3"/>
+<rect x="145.0" y="18.0" width="30" height="20" rx="3" fill="#1c2740" stroke="#d8b569" stroke-width="1.3"/><line x1="151.0" y1="25.0" x2="169.0" y2="25.0" stroke="rgba(250,248,243,0.55)"/><line x1="151.0" y1="31.0" x2="163.0" y2="31.0" stroke="rgba(250,248,243,0.55)"/><rect x="221.6" y="37.6" width="30" height="20" rx="3" fill="#1c2740" stroke="#d8b569" stroke-width="1.3"/><line x1="227.6" y1="44.6" x2="245.6" y2="44.6" stroke="rgba(250,248,243,0.55)"/><line x1="227.6" y1="50.6" x2="239.6" y2="50.6" stroke="rgba(250,248,243,0.55)"/><rect x="240.5" y="81.6" width="30" height="20" rx="3" fill="#1c2740" stroke="#d8b569" stroke-width="1.3"/><line x1="246.5" y1="88.6" x2="264.5" y2="88.6" stroke="rgba(250,248,243,0.55)"/><line x1="246.5" y1="94.6" x2="258.5" y2="94.6" stroke="rgba(250,248,243,0.55)"/><rect x="187.5" y="116.9" width="30" height="20" rx="3" fill="#1c2740" stroke="#d8b569" stroke-width="1.3"/><line x1="193.5" y1="123.9" x2="211.5" y2="123.9" stroke="rgba(250,248,243,0.55)"/><line x1="193.5" y1="129.9" x2="205.5" y2="129.9" stroke="rgba(250,248,243,0.55)"/><rect x="102.5" y="116.9" width="30" height="20" rx="3" fill="#1c2740" stroke="#d8b569" stroke-width="1.3"/><line x1="108.5" y1="123.9" x2="126.5" y2="123.9" stroke="rgba(250,248,243,0.55)"/><line x1="108.5" y1="129.9" x2="120.5" y2="129.9" stroke="rgba(250,248,243,0.55)"/><rect x="49.5" y="81.6" width="30" height="20" rx="3" fill="#1c2740" stroke="#d8b569" stroke-width="1.3"/><line x1="55.5" y1="88.6" x2="73.5" y2="88.6" stroke="rgba(250,248,243,0.55)"/><line x1="55.5" y1="94.6" x2="67.5" y2="94.6" stroke="rgba(250,248,243,0.55)"/><rect x="68.4" y="37.6" width="30" height="20" rx="3" fill="#1c2740" stroke="#d8b569" stroke-width="1.3"/><line x1="74.4" y1="44.6" x2="92.4" y2="44.6" stroke="rgba(250,248,243,0.55)"/><line x1="74.4" y1="50.6" x2="86.4" y2="50.6" stroke="rgba(250,248,243,0.55)"/>
+<circle cx="160" cy="80" r="15" fill="#d8b569"/><text x="160" y="85" text-anchor="middle" font-family="Fraunces,serif" font-size="14" font-weight="700" fill="#141b28">7</text>
+</svg></div>
         <h3>Seven Sept</h3>
         <p>Sept applications interconnectées pour piloter la distribution vidéo, de la vente à la logistique.</p>
         <span class="link-arrow">Voir le cas
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
         </span>
       </a>
-      <a href="realisations.html#ag-prevention" class="feature-card">
+      <a href="realisations.html#ag-prevention" class="feature-card feature-card--thumb">
+        <div class="feature-card__thumb"><svg viewBox="0 0 320 160" role="img" aria-label="Schéma : une application sur ordinateur et sur mobile, hébergée sur Azure" fill="none">
+<rect x="34" y="34" width="150" height="96" rx="5" fill="#1c2740" stroke="#d8b569" stroke-width="1.4"/>
+<line x1="34" y1="50" x2="184" y2="50" stroke="rgba(250,248,243,0.55)"/>
+<rect x="46" y="60" width="60" height="8" rx="2" fill="#d8b569" opacity=".85"/>
+<rect x="46" y="76" width="126" height="6" rx="2" fill="rgba(250,248,243,0.55)" opacity=".5"/><rect x="46" y="90" width="126" height="6" rx="2" fill="rgba(250,248,243,0.55)" opacity=".5"/><rect x="46" y="104" width="86" height="6" rx="2" fill="rgba(250,248,243,0.55)" opacity=".5"/>
+<rect x="226" y="24" width="56" height="112" rx="9" fill="#1c2740" stroke="#d8b569" stroke-width="1.4"/>
+<rect x="236" y="42" width="36" height="8" rx="2" fill="#d8b569" opacity=".85"/><rect x="236" y="58" width="36" height="26" rx="2" fill="rgba(250,248,243,0.55)" opacity=".35"/><rect x="236" y="92" width="36" height="6" rx="2" fill="rgba(250,248,243,0.55)" opacity=".5"/><rect x="236" y="104" width="24" height="6" rx="2" fill="rgba(250,248,243,0.55)" opacity=".5"/>
+<path d="M184 82 H226" stroke="#d8b569" stroke-width="1.3" stroke-dasharray="4 3"/>
+</svg></div>
         <h3>AG Prévention</h3>
         <p>Une application métier en production sur Azure, du bureau au chantier.</p>
         <span class="link-arrow">Voir le cas
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
         </span>
       </a>
-      <a href="realisations.html#tortues-geantes" class="feature-card">
+      <a href="realisations.html#tortues-geantes" class="feature-card feature-card--thumb">
+        <div class="feature-card__thumb"><svg viewBox="0 0 320 160" role="img" aria-label="Schéma : une application mobile de club avec liste de membres" fill="none">
+<rect x="116" y="12" width="88" height="136" rx="12" fill="#1c2740" stroke="#d8b569" stroke-width="1.5"/>
+<rect x="128" y="26" width="64" height="10" rx="2" fill="#d8b569" opacity=".85"/>
+<circle cx="138" cy="54" r="7" fill="rgba(250,248,243,0.55)" opacity=".5"/><rect x="152" y="49" width="40" height="5" rx="2" fill="rgba(250,248,243,0.55)" opacity=".6"/><rect x="152" y="58" width="26" height="4" rx="2" fill="rgba(250,248,243,0.55)" opacity=".35"/><circle cx="138" cy="80" r="7" fill="rgba(250,248,243,0.55)" opacity=".5"/><rect x="152" y="75" width="40" height="5" rx="2" fill="rgba(250,248,243,0.55)" opacity=".6"/><rect x="152" y="84" width="26" height="4" rx="2" fill="rgba(250,248,243,0.55)" opacity=".35"/><circle cx="138" cy="106" r="7" fill="rgba(250,248,243,0.55)" opacity=".5"/><rect x="152" y="101" width="40" height="5" rx="2" fill="rgba(250,248,243,0.55)" opacity=".6"/><rect x="152" y="110" width="26" height="4" rx="2" fill="rgba(250,248,243,0.55)" opacity=".35"/>
+<path d="M252 56 l22 8 v16 c0 14 -10 24 -22 28 c-12 -4 -22 -14 -22 -28 v-16 z" stroke="#d8b569" stroke-width="1.5" fill="none"/><path d="M243 82 l7 7 l12 -13" stroke="#d8b569" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="64" cy="64" r="10" stroke="rgba(250,248,243,0.55)"/><circle cx="64" cy="94" r="10" stroke="rgba(250,248,243,0.55)"/><path d="M74 64 H116 M74 94 H116" stroke="#d8b569" stroke-width="1.2" stroke-dasharray="4 3"/>
+</svg></div>
         <h3>Les Tortues Géantes</h3>
         <p>Une application mobile pour la vie d'un club associatif, adhésions et sécurité comprises.</p>
-        <span class="link-arrow">Voir le cas
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-        </span>
-      </a>
-      <a href="realisations.html#nexus-rh" class="feature-card">
-        <h3>Bertolis — Nexus RH</h3>
-        <p>Le même savoir-faire, devenu un produit : notre propre SIRH.</p>
         <span class="link-arrow">Voir le cas
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
         </span>
@@ -226,35 +233,58 @@
       </div>
       <div class="card">
         <h3>Rigueur</h3>
-        <p>Chaque solution est testée avant d'être déployée dans votre organisation : nous ne livrons pas une version encore instable pour tenir un délai. Cette exigence vaut aussi bien pour un outil sur mesure que pour Nexus RH, utilisé au quotidien par de vraies équipes RH.</p>
+        <p>Chaque solution est testée avant d'être déployée dans votre organisation : nous ne livrons pas une version encore instable pour tenir un délai. Cette exigence vaut aussi bien pour un outil sur mesure que pour nos produits Nexus RH et Nexus Gestion.</p>
       </div>
     </div>
   </section>
 
   <section class="container band band--gold-pale">
-    <div class="solution-block">
-      <div>
-        <p class="eyebrow">Notre solution SIRH</p>
-        <h2>Nexus RH</h2>
-        <p>Né du même savoir-faire que nos applications métier sur mesure, après avoir constaté ce besoin chez plusieurs clients. Congés, planning, paie, notes de frais et tickets restaurant réunis dans un seul outil clair, installable comme une vraie application sur PC, iPhone et Android. Chaque module s'active indépendamment selon les besoins de votre entreprise, avec un tarif affiché en clair et sans engagement de durée : vous ajoutez ou retirez un module quand votre organisation évolue.</p>
-        <div class="mini-stats">
-          <div class="mini-stat"><strong>9</strong><span>modules RH à la carte</span></div>
-          <div class="mini-stat"><strong>100%</strong><span>du prix affiché en clair</span></div>
-          <div class="mini-stat"><strong>0</strong><span>engagement de durée</span></div>
+    <div class="band-head band-head--wide">
+      <p class="eyebrow">Nos produits</p>
+      <h2>Deux logiciels nés de nos projets sur mesure.</h2>
+      <p>Le même savoir-faire, devenu des produits utilisables dès aujourd'hui : un SIRH et un logiciel de comptabilité, conçus pour fonctionner ensemble.</p>
+    </div>
+    <div class="product-grid">
+      <article class="product-card">
+        <div class="product-card__shot">
+          <div class="detail-shot"><div class="browser-chrome__bar" aria-hidden="true"><span class="browser-chrome__dot browser-chrome__dot--red"></span><span class="browser-chrome__dot browser-chrome__dot--yellow"></span><span class="browser-chrome__dot browser-chrome__dot--green"></span></div><img src="assets/nexus-screenshot.jpg" alt="Tableau de bord Nexus RH : effectif, congés, notes de frais et tickets restaurant réunis dans une seule interface." width="1280" height="760" loading="lazy"></div>
         </div>
-        <div class="btn-row">
-          <a href="nexus-rh.html" class="btn btn--gold">Découvrir Nexus RH</a>
-          <a href="https://www.nexus-rh.com" target="_blank" rel="noopener" class="btn btn--outline-marine">nexus-rh.com ↗</a>
+        <div class="product-card__body">
+          <p class="product-card__tag">SIRH</p>
+          <h3>Nexus RH</h3>
+          <p>Congés, planning, paie, notes de frais et tickets restaurant réunis dans un seul outil clair, installable comme une vraie application sur PC, iPhone et Android. Chaque module s'active indépendamment, avec un tarif affiché en clair et sans engagement de durée.</p>
+          <div class="mini-stats">
+            <div class="mini-stat"><strong>9</strong><span>modules RH à la carte</span></div>
+            <div class="mini-stat"><strong>0</strong><span>engagement de durée</span></div>
+          </div>
+          <div class="product-card__foot">
+            <div class="btn-row" style="margin-top:0;">
+              <a href="nexus-rh.html" class="btn btn--gold">Découvrir Nexus RH</a>
+              <a href="https://www.nexus-rh.com" target="_blank" rel="noopener" class="btn btn--outline-marine">nexus-rh.com ↗</a>
+            </div>
+          </div>
         </div>
-      </div>
-      <div class="solution-block__figure detail-shot">
-        <div class="browser-chrome__bar" aria-hidden="true">
-          <span class="browser-chrome__dot browser-chrome__dot--red"></span>
-          <span class="browser-chrome__dot browser-chrome__dot--yellow"></span>
-          <span class="browser-chrome__dot browser-chrome__dot--green"></span>
+      </article>
+      <article class="product-card">
+        <div class="product-card__shot">
+          <div class="detail-shot"><div class="browser-chrome__bar" aria-hidden="true"><span class="browser-chrome__dot browser-chrome__dot--red"></span><span class="browser-chrome__dot browser-chrome__dot--yellow"></span><span class="browser-chrome__dot browser-chrome__dot--green"></span></div><img src="assets/gestion/dashboard.webp" alt="Tableau de bord Nexus Gestion : trésorerie, créances clients et liste À faire" width="1280" height="760" loading="lazy"></div>
         </div>
-        <img src="assets/nexus-screenshot.jpg" alt="Tableau de bord Nexus RH : effectif, congés, notes de frais et tickets restaurant réunis dans une seule interface." loading="lazy">
-      </div>
+        <div class="product-card__body">
+          <p class="product-card__tag">Comptabilité</p>
+          <h3>Nexus Gestion</h3>
+          <p>La comptabilité de votre TPE, de la facture au bilan, sans jargon : factures conformes, banque, TVA et FEC se font presque tout seuls. Pensé pour les dirigeants qui ne sont pas comptables.</p>
+          <div class="mini-stats">
+            <div class="mini-stat"><strong>0 €</strong><span>pour les micro-entrepreneurs</span></div>
+            <div class="mini-stat"><strong>2 min</strong><span>pour une facture conforme</span></div>
+          </div>
+          <div class="product-card__foot">
+            <div class="btn-row" style="margin-top:0;">
+              <a href="nexus-gestion.html" class="btn btn--gold">Découvrir Nexus Gestion</a>
+              <a href="https://bertolis-dev.github.io/nexus-gestion/app/" target="_blank" rel="noopener" class="btn btn--outline-marine">Voir l'application ↗</a>
+            </div>
+          </div>
+        </div>
+      </article>
     </div>
   </section>
 
@@ -280,7 +310,7 @@
   <div class="container">
     <div class="footer-top">
       <div>
-        <span class="logo-text">Bertolis</span>
+        <span class="logo-wordmark logo-wordmark--footer"><span class="logo-wordmark__b">B</span>ERTOLIS</span>
         <p class="footer-tagline">Applications métier sur mesure et assistance administrative, pour les entreprises et les associations sans service informatique interne.</p>
       </div>
       <div class="footer-col">
@@ -290,15 +320,17 @@
           <li><a href="bertolis.html">Bertolis</a></li>
           <li><a href="realisations.html">Réalisations</a></li>
           <li><a href="nexus-rh.html">Nexus RH</a></li>
+          <li><a href="nexus-gestion.html">Nexus Gestion</a></li>
           <li><a href="a-propos.html">À propos</a></li>
           <li><a href="faq.html">FAQ</a></li>
           <li><a href="contact.html">Contact</a></li>
         </ul>
       </div>
       <div class="footer-col">
-        <h4>Solution SIRH</h4>
+        <h4>Nos produits</h4>
         <ul>
-          <li><a href="https://www.nexus-rh.com" target="_blank" rel="noopener">nexus-rh.com ↗</a></li>
+          <li><a href="https://www.nexus-rh.com" target="_blank" rel="noopener">Nexus RH ↗</a></li>
+          <li><a href="https://bertolis-dev.github.io/nexus-gestion/app/" target="_blank" rel="noopener">Nexus Gestion ↗</a></li>
         </ul>
       </div>
       <div class="footer-col">
@@ -318,6 +350,6 @@
   </div>
 </footer>
 
-<script src="js/main.js?v=13"></script>
+<script src="js/main.js?v=14"></script>
 </body>
 </html>

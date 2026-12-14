@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bertolis — Nexus Gestion : Banque rapprochée automatiquement</title>
+<meta name="description" content="Importez votre relevé : chaque virement est associé à sa facture (montant, numéro, nom du client), les paiements groupés et partiels compris.">
+<link rel="icon" type="image/png" href="assets/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta name="theme-color" content="#2c3e57">
+<link rel="canonical" href="https://www.bertolis.fr/nexus-gestion-banque.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Bertolis">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Bertolis — Nexus Gestion : Banque rapprochée automatiquement">
+<meta property="og:description" content="Importez votre relevé : chaque virement est associé à sa facture (montant, numéro, nom du client), les paiements groupés et partiels compris.">
+<meta property="og:url" content="https://www.bertolis.fr/nexus-gestion-banque.html">
+<meta property="og:image" content="https://www.bertolis.fr/assets/gestion/banque.webp">
+<meta property="og:image:width" content="1440">
+<meta property="og:image:height" content="900">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Bertolis — Nexus Gestion : Banque rapprochée automatiquement">
+<meta name="twitter:description" content="Importez votre relevé : chaque virement est associé à sa facture (montant, numéro, nom du client), les paiements groupés et partiels compris.">
+<meta name="twitter:image" content="https://www.bertolis.fr/assets/gestion/banque.webp">
+<link rel="stylesheet" href="css/fonts.css?v=1">
+<link rel="stylesheet" href="css/style.css?v=14">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Aller au contenu</a>
+
+<header class="site-header">
+  <div class="container">
+    <a href="index.html" class="logo-slot" aria-label="Bertolis — accueil">
+      <img src="assets/icon-mark.png" alt="" width="64" height="49"><span class="logo-wordmark"><span class="logo-wordmark__b">B</span>ERTOLIS</span>
+    </a>
+    <nav class="main-nav" aria-label="Navigation principale">
+      <ul class="main-nav__links">
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="bertolis.html">Bertolis</a></li>
+        <li><a href="realisations.html">Réalisations</a></li>
+        <li><a href="nexus-rh.html">Nexus RH</a></li>
+        <li><a href="nexus-gestion.html" aria-current="page">Nexus Gestion</a></li>
+      </ul>
+      <a href="contact.html" class="btn btn--gold nav-cta">Contact</a>
+    </nav>
+    <button class="hamburger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="mobile-nav">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<nav id="mobile-nav" class="mobile-nav" aria-label="Navigation mobile">
+  <div class="container">
+    <ul>
+      <li><a href="index.html">Accueil</a></li>
+      <li><a href="bertolis.html">Bertolis</a></li>
+      <li><a href="realisations.html">Réalisations</a></li>
+      <li><a href="nexus-rh.html">Nexus RH</a></li>
+      <li><a href="nexus-gestion.html" aria-current="page">Nexus Gestion</a></li>
+    </ul>
+    <a href="contact.html" class="btn btn--gold">Contact</a>
+  </div>
+</nav>
+
+<main id="main">
+
+  <section class="hero-band">
+    <div class="container hero">
+      <div>
+        <p class="eyebrow eyebrow--on-dark">Nexus Gestion</p>
+        <h1>Banque rapprochée automatiquement</h1>
+        <p class="hero__intro">Importez le relevé de votre banque et laissez Nexus faire le lien entre chaque mouvement et la facture ou la dépense qui lui correspond. Ce qui prend une demi-journée par mois dans un tableur se règle en quelques clics.</p>
+        <div class="btn-row">
+          <a href="nexus-gestion.html" class="btn btn--outline-cream">&larr; Toutes les fonctionnalités</a>
+          <a href="https://bertolis-dev.github.io/nexus-gestion/app/" target="_blank" rel="noopener" class="btn btn--gold">Voir Nexus Gestion &#8599;</a>
+        </div>
+      </div>
+      <figure class="hero__visual hero__visual--screenshot">
+        <div class="browser-chrome__bar" aria-hidden="true"><span class="browser-chrome__dot browser-chrome__dot--red"></span><span class="browser-chrome__dot browser-chrome__dot--yellow"></span><span class="browser-chrome__dot browser-chrome__dot--green"></span></div>
+        <img src="assets/gestion/banque.webp" alt="Écran Banque : virement associé à sa facture avec un indice de confiance" width="1440" height="900">
+        <figcaption class="screenshot-caption screenshot-caption--in">Pour chaque mouvement, Nexus propose la facture correspondante et explique pourquoi : montant identique, numéro de facture dans le libellé, nom du client. Ici, confiance à 100 %.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="container band band--tight">
+    <div class="band-head band-head--wide">
+      <p class="eyebrow">En pratique</p>
+      <h2>Ce que Nexus Gestion fait pour vous</h2>
+    </div>
+    <div class="card-grid">
+      <div class="card"><h3>Import de relevé en CSV, OFX, CAMT.053 ou QIF</h3><p>Toutes les banques françaises proposent au moins l’un de ces formats dans leur espace client. Nexus reconnaît les colonnes, les dates et les montants (y compris les exports de Qonto, Shine, Société Générale, Crédit Agricole, BNP Paribas, Boursorama et LCL). Une ligne illisible vous est signalée avec son numéro, sans bloquer le reste du relevé.</p></div>
+      <div class="card"><h3>Aucun doublon, même en réimportant</h3><p>Vous pouvez importer deux fois le même relevé, ou des relevés qui se chevauchent : les mouvements déjà connus sont reconnus et ignorés.</p></div>
+      <div class="card"><h3>Rapprochement intelligent</h3><p>Pour chaque encaissement, Nexus cherche la facture qui correspond : même montant, numéro de facture dans le libellé du virement, nom du client. Chaque proposition affiche ses raisons et un niveau de confiance ; vous validez d’un clic sur « Associer ».</p></div>
+      <div class="card"><h3>Paiements groupés et partiels</h3><p>Un client règle trois factures en un seul virement ? Nexus retrouve la combinaison. Il paie la moitié ? Le paiement partiel est enregistré et le reste dû reste suivi sur la facture.</p></div>
+      <div class="card"><h3>Nexus retient vos choix</h3><p>Quand vous catégorisez un prélèvement (Orange → Téléphone, TVA 20 %), Nexus le retient et le propose pour les suivants du même fournisseur. Vous validez toujours ; les règles se consultent et s’oublient dans les Paramètres.</p></div>
+      <div class="card"><h3>Une catégorie pour tout le reste</h3><p>Frais bancaires, billet de train, paiement de la TVA, acompte d’impôt, apport personnel : choisissez la catégorie dans une liste en français, indiquez le taux de TVA et si vous avez la facture. L’écriture est passée pour vous.</p></div>
+      <div class="card"><h3>Justificatif manquant signalé</h3><p>Si vous indiquez ne pas avoir la facture d’une dépense, elle reste signalée dans « À faire » jusqu’à ce que vous l’ajoutiez : indispensable pour récupérer la TVA et en cas de contrôle.</p></div>
+      <div class="card"><h3>État de rapprochement</h3><p>Saisissez le solde affiché par votre banque : Nexus le compare au solde comptable et vous montre l’écart éventuel, pour être sûr que rien n’a été oublié.</p></div>
+      <div class="card"><h3>Lettrage automatique</h3><p>Chaque paiement associé solde la facture dans les comptes clients et fournisseurs. Votre expert-comptable retrouve un compte client propre, sans pointage manuel.</p></div>
+    </div>
+  </section>
+
+  <section class="band band--gold-pale">
+    <div class="container">
+      <div class="band-head band-head--wide">
+        <p class="eyebrow">En images</p>
+        <h2>L'écran, tel que vous le verrez</h2>
+      </div>
+      <div class="gallery">
+        <figure class="gallery__item">
+          <div class="detail-shot"><div class="browser-chrome__bar" aria-hidden="true"><span class="browser-chrome__dot browser-chrome__dot--red"></span><span class="browser-chrome__dot browser-chrome__dot--yellow"></span><span class="browser-chrome__dot browser-chrome__dot--green"></span></div><img src="assets/gestion/accueil.webp" alt="Accueil avec la trésorerie et la liste À faire" width="1440" height="900" loading="lazy"></div>
+          <figcaption class="screenshot-caption">Sur l’accueil, votre trésorerie est à jour et les mouvements à justifier remontent dans la liste « À faire ».</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="band band--marine">
+    <div class="container">
+      <p class="eyebrow eyebrow--on-dark">Comment s'y prendre</p>
+      <h2 style="max-width:24ch; margin-bottom:40px;">4 étapes, pas une de plus.</h2>
+      <ol class="step-list">
+        <li><span class="step-list__num">01</span><p>Dans l’espace client de votre banque, téléchargez votre relevé (CSV, OFX, CAMT.053 ou QIF).</p></li>
+        <li><span class="step-list__num">02</span><p>Dans Nexus, cliquez sur « Importer un relevé » et choisissez le fichier.</p></li>
+        <li><span class="step-list__num">03</span><p>Pour chaque mouvement, validez la facture proposée ou choisissez une catégorie.</p></li>
+        <li><span class="step-list__num">04</span><p>Les mouvements passent dans « Déjà justifiées », vos factures sont marquées payées et votre trésorerie est à jour.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="container band band--tight">
+    <div class="band-head band-head--wide">
+      <p class="eyebrow">Pour qui</p>
+      <h2>Des cas d'usage concrets</h2>
+    </div>
+    <div class="card-grid">
+      <div class="card"><h3>Dirigeants pressés</h3><p>Dix minutes par mois pour une banque entièrement justifiée, au lieu d’une soirée de pointage.</p></div>
+      <div class="card"><h3>Entreprises avec beaucoup d’encaissements</h3><p>Paiements groupés, partiels ou avec des libellés approximatifs : Nexus retrouve les bonnes factures.</p></div>
+      <div class="card"><h3>Experts-comptables</h3><p>Un compte banque rapproché et des comptes clients lettrés, sans reprise en fin d’année.</p></div>
+    </div>
+  </section>
+
+  <section class="band band--gold-pale">
+    <div class="container">
+      <div class="band-head"><p class="eyebrow">Questions fréquentes</p></div>
+      <div class="faq-list">
+      <details class="faq-item"><summary>Nexus se connecte-t-il directement à ma banque ?</summary><p>Non : vous importez le relevé de votre banque (CSV, OFX, CAMT.053 ou QIF) en quelques secondes, depuis son espace client. Cela fonctionne avec toutes les banques, sans abonnement à un service de connexion.</p></details>
+      <details class="faq-item"><summary>Et si Nexus se trompe de facture ?</summary><p>Rien n’est associé sans votre validation. Vous voyez toujours la proposition et ses raisons avant de cliquer, et vous pouvez choisir une autre facture ou une catégorie à la place.</p></details>
+      <details class="faq-item"><summary>Que faire d’un mouvement qui ne me concerne pas ?</summary><p>Cliquez sur « Ignorer » : il sort de la liste à justifier sans créer d’écriture.</p></details>
+    </div>
+    </div>
+  </section>
+
+  <section class="container band band--tight">
+    <div class="band-head band-head--wide">
+      <p class="eyebrow">À voir aussi</p>
+    </div>
+    <div class="feature-grid">
+      <a href="nexus-gestion-factures.html" class="feature-card">
+        <div class="feature-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12v18l-2-1.5L14 21l-2-1.5L10 21l-2-1.5L6 21V3z"/><line x1="8.5" y1="8" x2="15.5" y2="8"/><line x1="8.5" y1="12" x2="15.5" y2="12"/></svg></div>
+        <h3>Factures conformes 2026-2027</h3>
+        <p>SIREN du client, nature des opérations, mentions obligatoires : la facture est bloquée tant qu’elle n’est pas conforme, avec la liste de ce qu’il manque.</p>
+        <span class="link-arrow">En savoir plus <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a>
+      <a href="nexus-gestion-depenses.html" class="feature-card">
+        <div class="feature-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 12.5l6.5-6.5a3 3 0 1 1 4.2 4.2L11 18a5 5 0 1 1-7-7l7.5-7.5"/></svg></div>
+        <h3>Dépenses en une catégorie</h3>
+        <p>« Carburant », « Loyer », « Logiciel » : vous choisissez la catégorie, Nexus applique les bonnes règles de TVA et repère les doublons.</p>
+        <span class="link-arrow">En savoir plus <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a>
+      <a href="nexus-gestion-tva.html" class="feature-card">
+        <div class="feature-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="5" x2="5" y2="19"/><circle cx="6.5" cy="6.5" r="2.5"/><circle cx="17.5" cy="17.5" r="2.5"/></svg></div>
+        <h3>TVA préparée pour vous</h3>
+        <p>Collectée, déductible, à payer : chaque mois, le montant est prêt et justifié facture par facture, TVA sur encaissements comprise.</p>
+        <span class="link-arrow">En savoir plus <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a>
+    </div>
+  </section>
+
+  <section class="band band--marine-darker cta-band">
+    <div class="container">
+      <div>
+        <h2>Une question sur cette fonctionnalité ?</h2>
+      </div>
+      <a href="contact.html" class="btn btn--gold">Nous en parler</a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-top">
+      <div>
+        <span class="logo-wordmark logo-wordmark--footer"><span class="logo-wordmark__b">B</span>ERTOLIS</span>
+        <p class="footer-tagline">Applications métier sur mesure et assistance administrative, pour les entreprises et les associations sans service informatique interne.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="bertolis.html">Bertolis</a></li>
+          <li><a href="realisations.html">Réalisations</a></li>
+          <li><a href="nexus-rh.html">Nexus RH</a></li>
+          <li><a href="nexus-gestion.html">Nexus Gestion</a></li>
+          <li><a href="a-propos.html">À propos</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Nos produits</h4>
+        <ul>
+          <li><a href="https://www.nexus-rh.com" target="_blank" rel="noopener">Nexus RH ↗</a></li>
+          <li><a href="https://bertolis-dev.github.io/nexus-gestion/app/" target="_blank" rel="noopener">Nexus Gestion ↗</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Nos métiers</h4>
+        <ul>
+          <li><a href="developpement-sur-mesure.html">Développement sur mesure</a></li>
+          <li><a href="assistance-administrative.html">Assistance administrative</a></li>
+          <li><a href="formation.html">Formation</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span data-year>2026</span> Bertolis — Tous droits réservés.</span>
+      <span><a href="mentions-legales.html">Mentions légales</a></span>
+      <span><a href="https://www.linkedin.com/company/111608362/" target="_blank" rel="noopener">LinkedIn ↗</a></span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js?v=14"></script>
+</body>
+</html>
