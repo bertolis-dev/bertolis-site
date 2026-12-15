@@ -1238,3 +1238,9 @@ figure { margin: 0; }
   .aside-card { position: static; }
   .footer-top { grid-template-columns: 1fr; }
 }
+
+/* v20 : formulaire de contact à cinq types de demande */
+@media (min-width: 981px) {
+  .type-selector { grid-template-columns: repeat(3, 1fr); }
+}
+.type-option__title { text-wrap: balance; }

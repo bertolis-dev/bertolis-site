@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Bertolis — Nexus Gestion, la comptabilité des TPE</title>
+<title>Nexus Gestion : comptabilité et facturation pour TPE | Bertolis</title>
 <meta name="description" content="Bertolis est l’éditeur de Nexus Gestion, la comptabilité de votre TPE de la facture au bilan, sans jargon : facturation, banque, TVA, FEC et clôture. Gratuit pour les micro-entrepreneurs.">
 <link rel="icon" type="image/png" href="assets/favicon-32.png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
@@ -12,14 +12,14 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Bertolis">
 <meta property="og:locale" content="fr_FR">
-<meta property="og:title" content="Bertolis — Nexus Gestion, la comptabilité des TPE">
+<meta property="og:title" content="Nexus Gestion : comptabilité et facturation pour TPE | Bertolis">
 <meta property="og:description" content="Bertolis est l’éditeur de Nexus Gestion, la comptabilité de votre TPE de la facture au bilan, sans jargon : facturation, banque, TVA, FEC et clôture. Gratuit pour les micro-entrepreneurs.">
 <meta property="og:url" content="https://www.bertolis.fr/nexus-gestion.html">
 <meta property="og:image" content="https://www.bertolis.fr/assets/gestion/dashboard.webp">
 <meta property="og:image:width" content="1280">
 <meta property="og:image:height" content="760">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Bertolis — Nexus Gestion, la comptabilité des TPE">
+<meta name="twitter:title" content="Nexus Gestion : comptabilité et facturation pour TPE | Bertolis">
 <meta name="twitter:description" content="Bertolis est l’éditeur de Nexus Gestion, la comptabilité de votre TPE de la facture au bilan, sans jargon : facturation, banque, TVA, FEC et clôture. Gratuit pour les micro-entrepreneurs.">
 <meta name="twitter:image" content="https://www.bertolis.fr/assets/gestion/dashboard.webp">
 <script type="application/ld+json">
@@ -34,8 +34,30 @@
   "publisher": { "@type": "Organization", "name": "Bertolis", "url": "https://www.bertolis.fr/" }
 }
 </script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Accueil",
+      "item": "https://www.bertolis.fr/index.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Nexus Gestion",
+      "item": "https://www.bertolis.fr/nexus-gestion.html"
+    }
+  ]
+}
+</script>
+<link rel="preload" href="assets/fonts/fraunces-v38-latin-variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/public-sans-v21-latin-variable.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="css/fonts.css?v=1">
-<link rel="stylesheet" href="css/style.css?v=19">
+<link rel="stylesheet" href="css/style.css?v=20">
 </head>
 <body>
 
@@ -89,7 +111,7 @@
         <p class="hero__price">0 € pour les micro-entrepreneurs</p>
         <div class="btn-row">
           <a href="https://bertolis-dev.github.io/nexus-gestion/app/" target="_blank" rel="noopener" class="btn btn--gold">Voir Nexus Gestion &#8599;</a>
-          <a href="contact.html" class="btn btn--outline-cream">En discuter avec nous</a>
+          <a href="contact.html?sujet=produit" class="btn btn--outline-cream">En discuter avec nous</a>
         </div>
       </div>
       <figure class="hero__visual hero__visual--screenshot">
@@ -329,7 +351,7 @@
         <h2>Une question sur Nexus Gestion ?</h2>
         <p class="cta-band__text">Dites-nous ce que vous voulez simplifier, nous vous répondons sous 24 heures ouvrées.</p>
       </div>
-      <a href="contact.html" class="btn btn--gold">Nous en parler</a>
+      <a href="contact.html?sujet=produit" class="btn btn--gold">Nous en parler</a>
     </div>
   </section>
 
@@ -387,6 +409,6 @@
   </div>
 </footer>
 
-<script src="js/main.js?v=19"></script>
+<script src="js/main.js?v=20"></script>
 </body>
 </html>

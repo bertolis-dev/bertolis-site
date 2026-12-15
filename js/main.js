@@ -117,33 +117,67 @@ function initContactForm() {
 
   var CONTACT_EMAIL = "contact@bertolis.fr";
   var status = document.getElementById("form-status");
-
   var fieldsCommon = document.getElementById("fields-common");
-  var fieldsApplication = document.getElementById("fields-application");
-  var fieldsAdministrative = document.getElementById("fields-administrative");
   var radios = form.querySelectorAll('input[name="request-type"]');
 
-  var APPLICATION_QUESTIONS = [
-    ["app-goal", "Objectif de l'outil"],
-    ["app-process", "Process à simplifier"],
-    ["app-users", "Nombre d'utilisateurs"],
-    ["app-timeline", "Délai souhaité"],
-    ["app-existing", "Outils existants à connecter/remplacer"]
-  ];
-  var ADMINISTRATIVE_QUESTIONS = [
-    ["adm-type", "Type de démarches"],
-    ["adm-frequency", "Fréquence du besoin"],
-    ["adm-volume", "Volume approximatif"],
-    ["adm-current", "Processus actuel"]
-  ];
+  var TYPES = {
+    application: {
+      label: "Création d'application", group: "fields-application",
+      questions: [
+        ["app-goal", "Objectif de l'outil"],
+        ["app-process", "Process à simplifier"],
+        ["app-users", "Nombre d'utilisateurs"],
+        ["app-timeline", "Délai souhaité"],
+        ["app-existing", "Outils existants à connecter/remplacer"],
+        ["app-budget", "Budget envisagé"]
+      ]
+    },
+    administrative: {
+      label: "Assistance administrative", group: "fields-administrative",
+      questions: [
+        ["adm-type", "Type de démarches"],
+        ["adm-frequency", "Fréquence du besoin"],
+        ["adm-volume", "Volume approximatif"],
+        ["adm-current", "Processus actuel"]
+      ]
+    },
+    formation: {
+      label: "Formation", group: "fields-formation",
+      questions: [
+        ["for-topic", "Sujet de formation"],
+        ["for-people", "Nombre de participants"],
+        ["for-level", "Niveau actuel"]
+      ]
+    },
+    produit: {
+      label: "Nexus RH / Nexus Gestion", group: "fields-produit",
+      questions: [
+        ["pro-product", "Logiciel concerné"],
+        ["pro-size", "Taille de la structure"],
+        ["pro-question", "Question ou besoin"]
+      ]
+    },
+    autre: { label: "Autre demande", group: null, questions: [] }
+  };
+
+  function showType(value) {
+    fieldsCommon.hidden = false;
+    Object.keys(TYPES).forEach(function (key) {
+      var g = TYPES[key].group && document.getElementById(TYPES[key].group);
+      if (g) g.hidden = key !== value;
+    });
+  }
 
   radios.forEach(function (radio) {
-    radio.addEventListener("change", function () {
-      fieldsCommon.hidden = false;
-      fieldsApplication.hidden = radio.value !== "application";
-      fieldsAdministrative.hidden = radio.value !== "administrative";
-    });
+    radio.addEventListener("change", function () { showType(radio.value); });
   });
+
+  // Présélection depuis un lien : contact.html?sujet=formation
+  var match = /[?&]sujet=([a-z]+)/.exec(location.search);
+  if (match && TYPES[match[1]]) {
+    var pre = form.querySelector('input[name="request-type"][value="' + match[1] + '"]');
+    if (pre) { pre.checked = true; showType(match[1]); }
+  }
 
   function showStatus(kind, message) {
     if (!status) return;
@@ -160,21 +194,21 @@ function initContactForm() {
     }
 
     var type = form.querySelector('input[name="request-type"]:checked');
-    if (!type) return;
-
-    var typeLabel = type.value === "application" ? "Création d'application" : "Assistance administrative";
+    if (!type || !TYPES[type.value]) return;
+    var def = TYPES[type.value];
+    var typeLabel = def.label;
     var val = function (id) {
       var el = document.getElementById(id);
       return el ? el.value.trim() : "";
     };
 
     var detailLines = [];
-    var questions = type.value === "application" ? APPLICATION_QUESTIONS : ADMINISTRATIVE_QUESTIONS;
-    questions.forEach(function (q) {
+    def.questions.forEach(function (q) {
       var v = val(q[0]);
       if (v) detailLines.push(q[1] + " : " + v);
     });
     if (val("f-message")) detailLines.push("Précisions complémentaires : " + val("f-message"));
+    if (val("f-source")) detailLines.push("Origine du contact : " + val("f-source"));
 
     var formData = new FormData();
     formData.set("access_key", form.querySelector('[name="access_key"]').value);
@@ -201,8 +235,10 @@ function initContactForm() {
         if (data.success) {
           form.reset();
           fieldsCommon.hidden = true;
-          fieldsApplication.hidden = true;
-          fieldsAdministrative.hidden = true;
+          Object.keys(TYPES).forEach(function (key) {
+            var g = TYPES[key].group && document.getElementById(TYPES[key].group);
+            if (g) g.hidden = true;
+          });
           showStatus("success", "Merci, votre demande a bien été envoyée. Nous vous répondons sous 24h ouvrées.");
         } else {
           showStatus("error", "L'envoi a échoué. Vous pouvez nous écrire directement à " + CONTACT_EMAIL + ".");

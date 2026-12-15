@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Bertolis — Contact</title>
+<title>Contact : parlons de votre projet | Bertolis</title>
 <meta name="description" content="Une question sur une application métier sur mesure, sur Nexus RH ou sur votre accompagnement administratif ? Contactez Bertolis directement.">
 <link rel="icon" type="image/png" href="assets/favicon-32.png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
@@ -12,14 +12,14 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Bertolis">
 <meta property="og:locale" content="fr_FR">
-<meta property="og:title" content="Bertolis — Contact">
+<meta property="og:title" content="Contact : parlons de votre projet | Bertolis">
 <meta property="og:description" content="Une question sur une application métier sur mesure, sur Nexus RH ou sur votre accompagnement administratif ? Contactez Bertolis directement.">
 <meta property="og:url" content="https://www.bertolis.fr/contact.html">
 <meta property="og:image" content="https://www.bertolis.fr/assets/og-image.jpg">
 <meta property="og:image:width" content="800">
 <meta property="og:image:height" content="420">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Bertolis — Contact">
+<meta name="twitter:title" content="Contact : parlons de votre projet | Bertolis">
 <meta name="twitter:description" content="Une question sur une application métier sur mesure, sur Nexus RH ou sur votre accompagnement administratif ? Contactez Bertolis directement.">
 <meta name="twitter:image" content="https://www.bertolis.fr/assets/og-image.jpg">
 <script type="application/ld+json">
@@ -32,8 +32,30 @@
   "description": "Bertolis conçoit et développe des applications métier sur mesure pour des entreprises et des associations sans service informatique interne, et les accompagne sur leurs démarches administratives."
 }
 </script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Accueil",
+      "item": "https://www.bertolis.fr/index.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Contact",
+      "item": "https://www.bertolis.fr/contact.html"
+    }
+  ]
+}
+</script>
+<link rel="preload" href="assets/fonts/fraunces-v38-latin-variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/public-sans-v21-latin-variable.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="css/fonts.css?v=1">
-<link rel="stylesheet" href="css/style.css?v=19">
+<link rel="stylesheet" href="css/style.css?v=20">
 </head>
 <body>
 
@@ -82,7 +104,7 @@
       <div>
       <p class="eyebrow eyebrow--on-dark">Contact</p>
       <h1>Parlons de votre projet.</h1>
-      <p class="hero__intro">Une question sur nos outils, sur Nexus RH ou sur notre accompagnement administratif ? Contactez-nous directement.</p>
+      <p class="hero__intro">Un projet à cadrer, une démarche à confier, une question sur Nexus RH ou Nexus Gestion ? Dites-nous où vous en êtes : un premier échange suffit pour savoir si nous pouvons vous aider.</p>
       <span class="badge-tag"><span class="badge-tag__dot"></span>Réponse sous 24h ouvrées</span>
     </div>
       <figure class="hero__art"><img src="assets/illustrations/contact.svg" alt="" width="480" height="380"></figure>
@@ -142,6 +164,36 @@
             <span class="type-option__desc">Un accompagnement sur vos démarches administratives.</span>
           </span>
         </label>
+        <label class="type-option">
+          <input type="radio" name="request-type" value="formation" required>
+          <span class="type-option__card">
+            <span class="type-option__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"><path d="M3 9l9-4 9 4-9 4-9-4z"/><path d="M7 11v4c0 1.5 2.2 3 5 3s5-1.5 5-3v-4"/></svg>
+            </span>
+            <span class="type-option__title">Formation</span>
+            <span class="type-option__desc">Une séance sur Excel, Pennylane ou la lecture de vos chiffres.</span>
+          </span>
+        </label>
+        <label class="type-option">
+          <input type="radio" name="request-type" value="produit" required>
+          <span class="type-option__card">
+            <span class="type-option__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"><rect x="3" y="4" width="18" height="13" rx="1.5"/><path d="M8 21h8M12 17v4"/></svg>
+            </span>
+            <span class="type-option__title">Nexus RH ou Nexus Gestion</span>
+            <span class="type-option__desc">Une question ou une démonstration de l’un de nos logiciels.</span>
+          </span>
+        </label>
+        <label class="type-option">
+          <input type="radio" name="request-type" value="autre" required>
+          <span class="type-option__card">
+            <span class="type-option__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 114 2c-.9.6-1.5 1.1-1.5 2.2M12 17h.01"/></svg>
+            </span>
+            <span class="type-option__title">Autre demande</span>
+            <span class="type-option__desc">Vous ne savez pas encore : décrivez votre situation, nous vous orienterons.</span>
+          </span>
+        </label>
       </div>
 
       <div id="fields-common" class="form-fields" hidden>
@@ -195,6 +247,60 @@
             <label for="app-existing">Avez-vous déjà des outils à connecter ou remplacer ? (Excel, logiciel existant…)</label>
             <input type="text" id="app-existing" name="app-existing">
           </div>
+          <div class="form-field">
+            <label for="app-budget">Budget envisagé (optionnel)</label>
+            <select id="app-budget" name="app-budget">
+              <option value="">Sélectionner…</option>
+              <option>Moins de 2 500 €</option>
+              <option>Entre 2 500 € et 5 000 €</option>
+              <option>Plus de 5 000 €</option>
+              <option>Je ne sais pas encore</option>
+            </select>
+          </div>
+        </div>
+
+        <div id="fields-formation" class="form-group" hidden>
+          <div class="form-field">
+            <label for="for-topic">Sur quel sujet souhaitez-vous vous former ?</label>
+            <textarea id="for-topic" name="for-topic" rows="3" placeholder="Ex. Excel débutant, Pennylane, tableau de bord mensuel…"></textarea>
+          </div>
+          <div class="form-row">
+            <div class="form-field">
+              <label for="for-people">Combien de participants ?</label>
+              <select id="for-people" name="for-people">
+                <option value="">Sélectionner…</option>
+                <option>Une personne</option>
+                <option>2 à 4 personnes</option>
+                <option>Plus de 4 personnes</option>
+              </select>
+            </div>
+            <div class="form-field">
+              <label for="for-level">Niveau actuel</label>
+              <input type="text" id="for-level" name="for-level" placeholder="Ex. débutant, utilisateur régulier…">
+            </div>
+          </div>
+        </div>
+
+        <div id="fields-produit" class="form-group" hidden>
+          <div class="form-row">
+            <div class="form-field">
+              <label for="pro-product">Quel logiciel vous intéresse ?</label>
+              <select id="pro-product" name="pro-product">
+                <option value="">Sélectionner…</option>
+                <option>Nexus RH</option>
+                <option>Nexus Gestion</option>
+                <option>Les deux</option>
+              </select>
+            </div>
+            <div class="form-field">
+              <label for="pro-size">Taille de votre structure</label>
+              <input type="text" id="pro-size" name="pro-size" placeholder="Ex. 12 salariés, micro-entreprise…">
+            </div>
+          </div>
+          <div class="form-field">
+            <label for="pro-question">Votre question ou votre besoin</label>
+            <textarea id="pro-question" name="pro-question" rows="3"></textarea>
+          </div>
         </div>
 
         <div id="fields-administrative" class="form-group" hidden>
@@ -226,6 +332,16 @@
           <label for="f-message">Précisions complémentaires</label>
           <textarea id="f-message" name="message" rows="3"></textarea>
         </div>
+        <div class="form-field">
+          <label for="f-source">Comment nous avez-vous connus ? (optionnel)</label>
+          <select id="f-source" name="source">
+            <option value="">Sélectionner…</option>
+            <option>Recherche sur internet</option>
+            <option>LinkedIn</option>
+            <option>Recommandation</option>
+            <option>Autre</option>
+          </select>
+        </div>
 
         <div class="form-field--consent">
           <input type="checkbox" id="f-consent" name="consent" required>
@@ -239,12 +355,12 @@
 
     <div class="contact-secondary">
       <div>
-        <h3>Vous voulez voir Nexus RH avant d'échanger ?</h3>
-        <p>Consultez la présentation complète du SIRH sur le site dédié.</p>
+        <h3>Vous voulez voir nos logiciels avant d'échanger ?</h3>
+        <p>Parcourez la présentation de Nexus RH et de Nexus Gestion, tarifs compris.</p>
       </div>
       <div class="btn-row">
-        <a href="nexus-rh.html" class="btn btn--outline-marine">Présentation Nexus RH</a>
-        <a href="https://www.nexus-rh.com" target="_blank" rel="noopener" class="btn btn--gold">nexus-rh.com ↗</a>
+        <a href="nexus-rh.html" class="btn btn--outline-marine">Nexus RH</a>
+        <a href="nexus-gestion.html" class="btn btn--gold">Nexus Gestion</a>
       </div>
     </div>
   </section>
@@ -303,6 +419,6 @@
   </div>
 </footer>
 
-<script src="js/main.js?v=19"></script>
+<script src="js/main.js?v=20"></script>
 </body>
 </html>
