@@ -1257,3 +1257,11 @@ figure { margin: 0; }
 .site-header .container { justify-content: flex-start; gap: 48px; }
 .hamburger { margin-left: auto; }
 @media (max-width: 1180px) { .site-header .container { gap: 28px; } }
+
+/* v25 : chiffres de preuve */
+.feature-card .proof__num { font-family: var(--font-title); font-size: 46px; line-height: 1; font-weight: 500; color: var(--gold-dark); margin-bottom: 12px; }
+
+/* v25 : menu à gauche, bouton « Contactez-nous » à droite */
+.main-nav { flex: 1; }
+.main-nav .nav-cta { margin-left: auto; }
+.container > .bullets li, .band .bullets li { margin-bottom: 12px; line-height: 1.7; }

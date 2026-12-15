@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Comment nous vérifions notre travail | Bertolis</title>
+<meta name="description" content="Nombre de tests, contrôles automatiques, protections des données, et ce que nos logiciels ne font pas encore : les preuves derrière Nexus Gestion, avec leur date.">
+<link rel="icon" type="image/png" href="assets/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta name="theme-color" content="#2c3e57">
+<link rel="canonical" href="https://www.bertolis.fr/fiabilite.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Bertolis">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Comment nous vérifions notre travail | Bertolis">
+<meta property="og:description" content="Nombre de tests, contrôles automatiques, protections des données, et ce que nos logiciels ne font pas encore : les preuves derrière Nexus Gestion, avec leur date.">
+<meta property="og:url" content="https://www.bertolis.fr/fiabilite.html">
+<meta property="og:image" content="https://www.bertolis.fr/assets/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Comment nous vérifions notre travail | Bertolis">
+<meta name="twitter:description" content="Nombre de tests, contrôles automatiques, protections des données, et ce que nos logiciels ne font pas encore : les preuves derrière Nexus Gestion, avec leur date.">
+<meta name="twitter:image" content="https://www.bertolis.fr/assets/og-image.jpg">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Accueil",
+      "item": "https://www.bertolis.fr/index.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Fiabilité",
+      "item": "https://www.bertolis.fr/fiabilite.html"
+    }
+  ]
+}
+</script>
+<link rel="preload" href="assets/fonts/fraunces-v38-latin-variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/public-sans-v21-latin-variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/fonts.css?v=1">
+<link rel="stylesheet" href="css/style.css?v=27">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Aller au contenu</a>
+
+<header class="site-header">
+  <div class="container">
+    <a href="index.html" class="logo-slot" aria-label="Bertolis — accueil">
+      <img src="assets/icon-mark.png" alt="" width="64" height="49"><span class="logo-wordmark"><span class="logo-wordmark__b">B</span>ERTOLIS</span>
+    </a>
+    <nav class="main-nav" aria-label="Navigation principale">
+      <ul class="main-nav__links">
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="bertolis.html">Bertolis</a></li>
+        <li><a href="realisations.html">Réalisations</a></li>
+        <li><a href="nexus-rh.html">Nexus RH</a></li>
+        <li><a href="nexus-gestion.html">Nexus Gestion</a></li>
+        <li><a href="offres.html">Tarifs</a></li>
+      </ul>
+      <a href="contact.html" class="btn btn--gold nav-cta">Contactez-nous</a>
+    </nav>
+    <button class="hamburger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="mobile-nav">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<nav id="mobile-nav" class="mobile-nav" aria-label="Navigation mobile">
+  <div class="container">
+    <ul>
+      <li><a href="index.html">Accueil</a></li>
+      <li><a href="bertolis.html">Bertolis</a></li>
+      <li><a href="realisations.html">Réalisations</a></li>
+      <li><a href="nexus-rh.html">Nexus RH</a></li>
+      <li><a href="nexus-gestion.html">Nexus Gestion</a></li>
+      <li><a href="offres.html">Tarifs</a></li>
+    </ul>
+    <a href="contact.html" class="btn btn--gold">Contactez-nous</a>
+  </div>
+</nav>
+
+<main id="main">
+
+  <section class="hero-band">
+    <div class="container hero">
+      <div>
+        <p class="eyebrow eyebrow--on-dark">Fiabilité</p>
+        <h1>Comment nous vérifions notre travail</h1>
+        <p class="hero__intro">Dire qu'un logiciel est fiable ne prouve rien. Cette page liste ce qui est contrôlé sur Nexus Gestion, avec les chiffres et leur date, ainsi que ce qui ne l'est pas encore.</p>
+        <p class="article-meta">Chiffres relevés le 15 décembre 2026</p>
+      </div>
+      <aside class="hero-panel" aria-label="Au sommaire">
+        <p class="hero-panel__title">Au sommaire</p>
+        <ul class="hero-panel__list">
+          <li><span class="hero-panel__num">01</span><a href="#controles">Ce qui est contrôlé</a></li>
+          <li><span class="hero-panel__num">02</span><a href="#protections">Ce qui protège vos données</a></li>
+          <li><span class="hero-panel__num">03</span><a href="#limites">Ce que nous ne faisons pas encore</a></li>
+          <li><span class="hero-panel__num">04</span><a href="#responsable">Qui répond de tout cela</a></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section class="container band band--tight" id="controles">
+    <div class="band-head band-head--wide">
+      <h2>Ce qui est contrôlé avant chaque mise en ligne</h2>
+      <p>Une nouvelle version de Nexus Gestion n'est publiée que si les contrôles de mise en forme, les tests unitaires, les tests de bout en bout et la validation des factures électroniques réussissent tous. Le script de publication s'arrête sinon.</p>
+    </div>
+    <div class="feature-grid">
+      <div class="feature-card">
+        <p class="proof__num">718</p>
+        <h3>tests automatisés, tous réussis</h3>
+        <p>Ils vérifient le moteur comptable (partie double, TVA, rapprochement bancaire, clôture, FEC) et la base de données. Relevé du 15 décembre 2026 sur 132 fichiers de test.</p>
+      </div>
+      <div class="feature-card">
+        <p class="proof__num">16</p>
+        <h3>cas de factures électroniques validés</h3>
+        <p>Chaque type de facture (franchise, autoliquidation, avoir, acompte, export…) passe dans le contrôle officiel Schematron et le contrôle PDF/A-3 du format Factur-X.</p>
+      </div>
+      <div class="feature-card">
+        <p class="proof__num">OWASP</p>
+        <h3>analyse de sécurité automatique, chaque semaine</h3>
+        <p>L'outil OWASP ZAP examine l'application publiée à chaque mise en ligne et chaque lundi. Sa dernière exécution, le 14 décembre 2026, est sans échec.</p>
+      </div>
+    </div>
+    <ul class="bullets" style="margin-top:34px; max-width:72ch;">
+      <li><strong>Une vraie base de données dans les tests :</strong> les tests de la base tournent sur PostgreSQL avec les migrations réelles, pas sur une copie simplifiée. Quand une faille a été trouvée, elle a reçu un test qui reproduit l'attaque avant d'être corrigée.</li>
+      <li><strong>Des parcours complets :</strong> créer une facture, justifier des transactions, préparer la TVA, relancer, clôturer, préparer la déclaration URSSAF, sur ordinateur et sur mobile.</li>
+      <li><strong>Accessibilité :</strong> l'outil axe-core est bloquant dans les tests, et les écrans principaux se parcourent au clavier.</li>
+    </ul>
+  </section>
+
+  <section class="band band--gold-pale" id="protections">
+    <div class="container">
+      <div class="band-head band-head--wide">
+        <h2>Ce qui protège vos données</h2>
+        <p>Chaque point se vérifie dans le fonctionnement de l'application, pas seulement dans nos descriptions.</p>
+      </div>
+      <div class="check-list">
+        <div class="check-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l5 5L20 6"/></svg><p><strong class="ci-title">Isolement entre entreprises</strong>Il est appliqué par la base de données, ligne par ligne. Une erreur de l'interface ne peut pas faire apparaître les données d'une autre entreprise.</p></div>
+        <div class="check-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l5 5L20 6"/></svg><p><strong class="ci-title">Écritures verrouillées</strong>Une écriture validée et une facture émise ne se modifient plus : la base refuse. Une correction passe par un avoir ou une contre-passation visibles.</p></div>
+        <div class="check-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l5 5L20 6"/></svg><p><strong class="ci-title">Journal d'audit chaîné</strong>Chaque opération est inscrite avec son auteur et sa date, et reliée à la précédente par une empreinte numérique : une ligne retirée se voit.</p></div>
+        <div class="check-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l5 5L20 6"/></svg><p><strong class="ci-title">Double authentification</strong>Elle est obligatoire pour tous les comptes, y compris le nôtre pour l'assistance. Nos accès à vos données sont limités à ce que vous nous autorisez, pour une durée donnée, et tracés.</p></div>
+        <div class="check-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l5 5L20 6"/></svg><p><strong class="ci-title">Sauvegarde nocturne</strong>Une copie complète chaque nuit, conservée 30 jours, avec une procédure de restauration testée. Elle protège d'une fausse manipulation ou d'une donnée effacée par erreur.</p></div>
+        <div class="check-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l5 5L20 6"/></svg><p><strong class="ci-title">Export complet</strong>Un bouton télécharge toutes les données de votre entreprise en un fichier, à tout moment. Vous pouvez partir avec elles.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="container band band--tight" id="limites">
+    <div class="band-head band-head--wide">
+      <h2>Ce que nous ne faisons pas encore</h2>
+      <p>Une page de preuves qui ne montre que le positif ne prouve pas grand-chose. Voici les limites actuelles.</p>
+    </div>
+    <ul class="bullets" style="max-width:72ch;">
+      <li><strong>Nexus Gestion n'est pas une plateforme agréée de facturation électronique.</strong> Il prépare des factures Factur-X et lit celles que vous recevez ; l'envoi officiel passe par la plateforme que vous choisissez.</li>
+      <li><strong>Les taux et seuils réglementaires</strong> (cotisations, franchise de TVA, plafonds) sont paramétrés à partir des sources officielles et datés par année, mais ils n'ont pas encore été relus par un expert-comptable. Quand une valeur est incertaine, l'écran signale qu'elle n'est pas incluse dans l'estimation.</li>
+      <li><strong>Le fichier FEC</strong> est produit au format de l'administration et relu par notre propre importeur ; il n'a pas encore passé l'outil de test officiel de la DGFiP.</li>
+      <li><strong>La sauvegarde nocturne</strong> reste dans le même espace que les données. Elle ne remplace pas une copie hors site : pour cela, l'export complet permet de conserver votre propre copie.</li>
+      <li><strong>Les formules pour sociétés</strong> (rapprochement bancaire avancé, TVA, clôture) sont en préparation : seule la formule micro-entrepreneur est ouverte aujourd'hui.</li>
+    </ul>
+  </section>
+
+  <section class="band band--marine" id="responsable">
+    <div class="container">
+      <div class="band-head band-head--wide">
+        <h2>Qui répond de tout cela</h2>
+        <p>Bertolis est une EURL immatriculée au RCS de Meaux sous le numéro SIREN 100 782 358. Sa gérante, Betty Aubert, conçoit, développe et fait évoluer les logiciels, et répond aux questions.</p>
+      </div>
+      <p style="display:flex; flex-wrap:wrap; gap:14px; margin-top:26px;">
+        <a href="contact.html?sujet=produit" class="btn btn--gold">Poser une question</a>
+        <a href="a-propos.html" class="btn btn--outline-cream">Qui est Betty Aubert ?</a>
+        <a href="nexus-gestion-securite.html" class="btn btn--outline-cream">Détail de la sécurité</a>
+      </p>
+    </div>
+  </section>
+
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-top">
+      <div>
+        <span class="logo-wordmark logo-wordmark--footer"><span class="logo-wordmark__b">B</span>ERTOLIS</span>
+        <p class="footer-tagline">Applications métier sur mesure et assistance administrative, pour les entreprises et les associations sans service informatique interne.</p>
+        <p class="footer-tagline" style="margin-top:12px;"><a href="mailto:contact@bertolis.fr" style="border-bottom:1px solid rgba(216,181,105,0.5);">contact@bertolis.fr</a><br>Saint-Cyr-sur-Morin (77)</p>
+      </div>
+      <div class="footer-col">
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="bertolis.html">Bertolis</a></li>
+          <li><a href="realisations.html">Réalisations</a></li>
+          <li><a href="nexus-rh.html">Nexus RH</a></li>
+          <li><a href="nexus-gestion.html">Nexus Gestion</a></li>
+          <li><a href="a-propos.html">À propos</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Nos produits</h4>
+        <ul>
+          <li><a href="https://www.nexus-rh.com" target="_blank" rel="noopener">Nexus RH ↗</a></li>
+          <li><a href="https://bertolis-dev.github.io/nexus-gestion/app/" target="_blank" rel="noopener">Nexus Gestion ↗</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Nos métiers</h4>
+        <ul>
+          <li><a href="developpement-sur-mesure.html">Développement sur mesure</a></li>
+          <li><a href="assistance-administrative.html">Assistance administrative</a></li>
+          <li><a href="formation.html">Formation</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Ressources</h4>
+        <ul>
+          <li><a href="offres.html">Offres et tarifs</a></li>
+          <li><a href="guides.html">Guides</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span data-year>2026</span> Bertolis — Tous droits réservés.</span>
+      <span><a href="mentions-legales.html">Mentions légales</a></span>
+      <span><a href="https://www.linkedin.com/company/111608362/" target="_blank" rel="noopener">LinkedIn ↗</a></span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js?v=27"></script>
+</body>
+</html>
