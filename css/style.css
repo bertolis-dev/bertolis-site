@@ -1709,3 +1709,97 @@ section[id], .hero-band { scroll-margin-top: 112px; }
 .product-card:not(:nth-child(even)) .btn--outline-marine:hover { background: var(--gold-light); border-color: var(--gold-light); color: #141b28; }
 .product-card__shot { background: transparent; padding: 28px 32px 0; }
 .product-card__shot .detail-shot { border-radius: 14px 14px 0 0; box-shadow: 0 0 0 1px rgba(28, 39, 64, 0.14), 0 -8px 40px rgba(0, 0, 0, 0.18); }
+
+/* ==========================================================================
+   v32 : finition « éditoriale » : titres en Fraunces, ornements dorés, cartes en relief,
+   lueurs discrètes sur les fonds marine, apparition échelonnée
+   ========================================================================== */
+:root {
+  --font-title: "Fraunces", Georgia, "Times New Roman", serif;
+  --font-body: "Public Sans", "Segoe UI", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+  --font-label: var(--font-body);
+  --shadow-soft: 0 1px 0 rgba(255, 255, 255, 0.9) inset, 0 14px 34px -20px rgba(28, 39, 64, 0.35);
+  --shadow-lift: 0 1px 0 rgba(255, 255, 255, 0.9) inset, 0 24px 44px -22px rgba(28, 39, 64, 0.45);
+}
+body { letter-spacing: 0; line-height: 1.6; }
+h1, h2, h3, h4 { font-family: var(--font-title); font-weight: 600; letter-spacing: -0.012em; font-optical-sizing: auto; }
+.hero h1, .page-title { font-size: clamp(38px, 5.6vw, 68px); line-height: 1.08; letter-spacing: -0.02em; font-weight: 600; max-width: 20ch; }
+.hero__intro, .page-lead { font-family: var(--font-body); font-size: clamp(18px, 2vw, 21px); line-height: 1.65; letter-spacing: 0; }
+.band-head h2 { font-size: clamp(30px, 4.2vw, 48px); line-height: 1.12; letter-spacing: -0.018em; }
+.band-head p { font-size: clamp(17px, 1.8vw, 19px); line-height: 1.65; }
+.cta-band h2 { font-size: clamp(28px, 3.8vw, 42px); letter-spacing: -0.016em; }
+.feature-card h3, .card h3, .pillar h3, .check-list .ci-title, .two-up__item h3, .plan h3 { font-family: var(--font-title); letter-spacing: -0.008em; }
+.nav-cta.btn, .btn { font-family: var(--font-body); letter-spacing: 0; }
+.main-nav__links a, .mobile-nav a { font-family: var(--font-body); letter-spacing: 0; }
+.mobile-nav a { font-family: var(--font-title); font-size: 24px; }
+.subnav__title { font-family: var(--font-title); }
+.plan__price, .plan__rows strong, .feature-card .proof__num { font-family: var(--font-title); letter-spacing: -0.02em; }
+
+/* surtitres : petites capitales espacées, filets dorés de part et d'autre */
+.eyebrow { font-family: var(--font-body); font-size: 12.5px; font-weight: 600; letter-spacing: 0.18em; text-transform: uppercase; color: var(--gold-dark); gap: 14px; }
+.eyebrow::before { display: block; width: 26px; height: 1px; background: var(--gold); }
+.hero-band .eyebrow::after, .band-head .eyebrow::after { content: ""; display: block; width: 26px; height: 1px; background: var(--gold); flex: none; }
+.eyebrow--on-dark, .hero-band .eyebrow--on-dark { color: var(--gold-light); }
+.eyebrow--on-dark::before, .hero-band .eyebrow::after { background: var(--gold-light); }
+
+/* ornement sous les titres de section : filets et losange doré */
+.band-head h2::before {
+  width: 96px; height: 12px; margin: 0 auto 22px; border-radius: 0; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='12' viewBox='0 0 96 12'%3E%3Cpath d='M0 6h36M60 6h36' stroke='%23c9a25e' stroke-width='1.2'/%3E%3Cpath d='M48 1l5 5-5 5-5-5z' fill='%23c9a25e'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+
+/* hero : lueur dorée discrète et filet de pied */
+.hero-band {
+  background:
+    radial-gradient(760px 380px at 82% -8%, rgba(201, 162, 94, 0.26), transparent 66%),
+    radial-gradient(640px 360px at 6% 8%, rgba(76, 108, 160, 0.34), transparent 66%),
+    linear-gradient(180deg, #121a2b 0%, #1c2740 58%, #2c3e57 100%);
+  border-bottom: 1px solid rgba(216, 181, 105, 0.45);
+}
+.hero__visual--screenshot, .hero__visual--screenshot:hover, .montage__shot { box-shadow: 0 0 0 1px rgba(251, 248, 241, 0.16), 0 40px 80px -28px rgba(0, 0, 0, 0.75), 0 0 90px -20px rgba(201, 162, 94, 0.28); }
+.band--marine { background: radial-gradient(700px 320px at 90% 0%, rgba(201, 162, 94, 0.14), transparent 70%), var(--marine); }
+.band--marine-darker, .cta-band { background: radial-gradient(640px 280px at 12% 0%, rgba(76, 108, 160, 0.28), transparent 70%), var(--marine-darker); }
+.cta-band { border-top: 1px solid rgba(216, 181, 105, 0.35); }
+
+/* cartes en relief, lisérés dorés, léger soulèvement au survol */
+.card, .feature-card, .pillar, .two-up__item, .plan, .check-list .check-item, .facts, .aside-card, .faq-item, .type-option__card, .contact-card {
+  background: linear-gradient(180deg, #fffdf8 0%, #f6efdf 100%);
+  border: 1px solid rgba(201, 162, 94, 0.45);
+  box-shadow: var(--shadow-soft);
+  transition: transform 0.28s cubic-bezier(0.2, 0.7, 0.2, 1), box-shadow 0.28s ease, border-color 0.28s ease;
+}
+.band--gold-pale .card, .band--gold-pale .feature-card, .band--gold-pale .pillar, .band--gold-pale .two-up__item, .band--gold-pale .plan, .band--gold-pale .check-list .check-item, .band--gold-pale .faq-item, .band--gold-pale .facts, .band--gold-pale .type-option__card { background: linear-gradient(180deg, #ffffff 0%, #fcf9f1 100%); border: 1px solid rgba(201, 162, 94, 0.45); }
+.card:hover, .feature-card:hover, .pillar:hover, .two-up__item:hover, .plan:hover, .check-list .check-item:hover, a.feature-card:hover, .band--gold-pale a.feature-card:hover, .band--gold-pale .feature-card:hover, .band--gold-pale .card:hover {
+  transform: translateY(-5px); box-shadow: var(--shadow-lift); border-color: var(--gold);
+  background: linear-gradient(180deg, #ffffff 0%, #f8f1e2 100%);
+}
+.faq-item:hover, .contact-card:hover { transform: none; }
+.check-list .check-item svg, .feature-card__icon, .pillar__icon { border-radius: 12px; }
+.feature-card__icon, .pillar__icon, .type-option__icon { display: inline-flex; align-items: center; justify-content: center; width: 52px; height: 52px; background: linear-gradient(160deg, rgba(216, 181, 105, 0.35), rgba(201, 162, 94, 0.14)); border-radius: 14px; box-shadow: inset 0 0 0 1px rgba(201, 162, 94, 0.5); }
+.feature-card__icon svg, .pillar__icon svg, .type-option__icon svg { width: 26px; height: 26px; }
+.band--marine .feature-card, .band--marine .card { background: rgba(251, 248, 241, 0.06); border-color: rgba(216, 181, 105, 0.35); box-shadow: none; }
+
+/* tuiles produit */
+.product-card { background: linear-gradient(170deg, #223052 0%, #141b28 100%); border: 1px solid rgba(216, 181, 105, 0.4); box-shadow: 0 30px 60px -34px rgba(20, 27, 40, 0.8); }
+.product-card:nth-child(even) { background: linear-gradient(180deg, #fffdf8 0%, #f3ebd9 100%); border-color: rgba(201, 162, 94, 0.5); box-shadow: var(--shadow-soft); }
+.product-card:hover { transform: translateY(-6px); box-shadow: 0 40px 70px -34px rgba(20, 27, 40, 0.85); background: linear-gradient(170deg, #223052 0%, #141b28 100%); border-color: var(--gold); }
+.product-card:nth-child(even):hover { background: linear-gradient(180deg, #fffdf8 0%, #f3ebd9 100%); box-shadow: var(--shadow-lift); }
+
+/* boutons : relief doré discret */
+.btn--gold, .btn--gold:hover { background: linear-gradient(180deg, #dcbb74 0%, #c9a25e 100%); box-shadow: 0 1px 0 rgba(255, 255, 255, 0.45) inset, 0 8px 20px -10px rgba(133, 97, 26, 0.7); }
+.btn--gold:hover { background: linear-gradient(180deg, #e6c987 0%, #d3ad69 100%); transform: translateY(-1px); }
+.btn--outline-marine:hover, .btn--outline-cream:hover { transform: translateY(-1px); }
+
+/* en-tête : filet doré plus fin, logo un peu plus présent */
+.site-header { border-bottom: 1px solid rgba(201, 162, 94, 0.7); box-shadow: 0 8px 24px -18px rgba(28, 39, 64, 0.4); }
+.logo-slot img { height: 34px; }
+.logo-wordmark { font-size: 18px; }
+
+/* tableaux, formulaires */
+.compare-wrap { box-shadow: var(--shadow-soft); background: linear-gradient(180deg, #fffdf8, #f6efdf); }
+.compare-table thead th { font-family: var(--font-body); letter-spacing: 0.06em; text-transform: uppercase; font-size: 11.5px; }
+.form-field input, .form-field textarea, .form-field select { border-radius: 12px; box-shadow: 0 1px 2px rgba(28, 39, 64, 0.06) inset; }
+
+/* pied de page */
+.site-footer { background: radial-gradient(800px 300px at 85% 0%, rgba(201, 162, 94, 0.12), transparent 70%), var(--marine-darker); }
+
+@media (prefers-reduced-motion: reduce) { .card:hover, .feature-card:hover, .pillar:hover, .two-up__item:hover, .plan:hover, .product-card:hover { transform: none; } }

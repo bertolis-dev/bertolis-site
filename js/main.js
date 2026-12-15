@@ -50,9 +50,11 @@ function initScrollReveal() {
   if (!els.length) return;
 
   els.forEach(function (el) {
+    var siblings = el.parentElement ? Array.prototype.indexOf.call(el.parentElement.children, el) : 0;
     el.style.opacity = "0";
-    el.style.transform = "translateY(14px)";
-    el.style.transition = "opacity 0.5s ease, transform 0.5s ease";
+    el.style.transform = "translateY(22px)";
+    el.style.transition = "opacity 0.7s ease, transform 0.7s cubic-bezier(0.2, 0.7, 0.2, 1)";
+    el.style.transitionDelay = Math.min(siblings, 5) * 70 + "ms";
   });
 
   var io = new IntersectionObserver(
