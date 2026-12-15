@@ -1252,3 +1252,8 @@ figure { margin: 0; }
 .article .compare-table { min-width: 0; }
 .article .compare-table th, .article .compare-table td { padding: 12px 14px; font-size: 14.5px; }
 .article .compare-table td:first-child { width: 34%; }
+
+/* v24 : menu aligné à gauche, à côté du logo */
+.site-header .container { justify-content: flex-start; gap: 48px; }
+.hamburger { margin-left: auto; }
+@media (max-width: 1180px) { .site-header .container { gap: 28px; } }
