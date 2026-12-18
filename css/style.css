@@ -708,7 +708,7 @@ a.feature-card { display: block; text-decoration: none; color: inherit; }
   bottom: -90px;
   width: 380px;
   height: 380px;
-  background: url("../assets/icon-mark.png") no-repeat center / contain;
+  background: url("../assets/b-mark.png") no-repeat center / contain;
   opacity: 0.05;
   pointer-events: none;
 }
@@ -1819,3 +1819,15 @@ h1, h2, h3, h4 { font-family: var(--font-title); font-weight: 600; letter-spacin
 .photo-band__text p { font-family: var(--font-title); font-size: clamp(26px, 4vw, 44px); line-height: 1.18; letter-spacing: -0.015em; font-weight: 600; color: #fbf8f1; margin: 0 0 22px; }
 @media (max-width: 880px) { .hero__art--photo { max-width: 100%; } }
 @media (prefers-reduced-motion: reduce) { .two-up__item:hover .two-up__art--photo img { transform: none; } }
+
+/* ==========================================================================
+   v34 : nouveau logo (mot « Bertolis », B doré) en image, en-tête et pied de page
+   ========================================================================== */
+.logo-slot { gap: 0; }
+.logo-slot img.logo-img { height: 36px; width: auto; display: block; }
+.logo-img--footer { height: 40px; width: auto; display: block; }
+.site-footer::before { background-image: url("../assets/b-mark.png"); background-size: contain; opacity: 0.06; }
+@media (max-width: 880px) { .logo-slot img.logo-img { height: 30px; } }
+.main-nav a, .main-nav .nav-cta { white-space: nowrap; }
+@media (max-width: 1100px) { .logo-slot img.logo-img { height: 30px; } .site-header .container { gap: 18px; } .main-nav__links { gap: 16px; } }
+@media (min-width: 761px) and (max-width: 900px) { .logo-slot img.logo-img { height: 26px; } .site-header .container { gap: 12px; } .main-nav__links { gap: 10px; } .main-nav__links a { font-size: 13px; } .nav-cta.btn { padding-left: 14px; padding-right: 14px; font-size: 13px; } }
