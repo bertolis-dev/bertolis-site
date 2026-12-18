@@ -1803,3 +1803,19 @@ h1, h2, h3, h4 { font-family: var(--font-title); font-weight: 600; letter-spacin
 .site-footer { background: radial-gradient(800px 300px at 85% 0%, rgba(201, 162, 94, 0.12), transparent 70%), var(--marine-darker); }
 
 @media (prefers-reduced-motion: reduce) { .card:hover, .feature-card:hover, .pillar:hover, .two-up__item:hover, .plan:hover, .product-card:hover { transform: none; } }
+
+/* ==========================================================================
+   v33 : vraies photos (sans personnes) en haut de page et sur l'accueil
+   ========================================================================== */
+.hero__art--photo { background: transparent; padding: 0; overflow: hidden; max-width: 560px; aspect-ratio: 4 / 3; border-radius: var(--radius-lg); border: 1px solid rgba(216, 181, 105, 0.55); box-shadow: 0 34px 70px -30px rgba(0, 0, 0, 0.75), 0 0 80px -24px rgba(201, 162, 94, 0.3); }
+.hero__art--photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.two-up__art--photo { padding: 0; background: var(--navy, #1c2740); overflow: hidden; aspect-ratio: 4 / 3; border-bottom: 1px solid rgba(201, 162, 94, 0.5); }
+.two-up__art--photo img { width: 100%; height: 100%; object-fit: cover; margin: 0; transition: transform 0.8s cubic-bezier(0.2, 0.7, 0.2, 1); }
+.two-up__item:hover .two-up__art--photo img { transform: scale(1.05); }
+.photo-band { position: relative; min-height: clamp(280px, 38vw, 460px); display: flex; align-items: center; justify-content: center; text-align: center; color: #fbf8f1; overflow: hidden; border-top: 1px solid rgba(216, 181, 105, 0.5); border-bottom: 1px solid rgba(216, 181, 105, 0.5); background: #141b28; }
+.photo-band img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.photo-band::before { content: ""; position: absolute; inset: 0; z-index: 1; background: linear-gradient(180deg, rgba(20, 27, 40, 0.55), rgba(20, 27, 40, 0.72)); }
+.photo-band__text { position: relative; z-index: 2; padding: 40px 24px; max-width: 760px; }
+.photo-band__text p { font-family: var(--font-title); font-size: clamp(26px, 4vw, 44px); line-height: 1.18; letter-spacing: -0.015em; font-weight: 600; color: #fbf8f1; margin: 0 0 22px; }
+@media (max-width: 880px) { .hero__art--photo { max-width: 100%; } }
+@media (prefers-reduced-motion: reduce) { .two-up__item:hover .two-up__art--photo img { transform: none; } }
