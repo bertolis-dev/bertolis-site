@@ -1,0 +1,19 @@
+/* Thèmes de saison : socle commun (bandeau, particules, impression, mouvement réduit) */
+html.saison body { padding-top: 40px; }
+html.saison-sans-bandeau body { padding-top: 0; }
+html.saison-sans-bandeau .saison-bandeau { display: none; }
+.saison-bandeau { position: absolute; top: 0; left: 0; right: 0; height: 40px; z-index: 39; display: flex; align-items: center; justify-content: center; background: var(--sb-bg, #1c2740); color: var(--sb-fg, #fbf8f1); font: 600 13.5px/1.2 var(--font-body, system-ui, sans-serif); letter-spacing: 0.01em; }
+.saison-bandeau p { margin: 0; padding: 0 48px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 100%; color: inherit; }
+.saison-bandeau p::before, .saison-bandeau p::after { content: var(--sb-ico, "\2726"); color: var(--sb-ac, #e8c775); margin: 0 0.75em; font-size: 0.95em; }
+.saison-bandeau .s { display: none; }
+.saison-bandeau button { position: absolute; right: 10px; top: 50%; transform: translateY(-50%); width: 28px; height: 28px; border: 0; background: transparent; color: inherit; font-size: 20px; line-height: 1; cursor: pointer; border-radius: 50%; opacity: 0.75; padding: 0; }
+.saison-bandeau button:hover, .saison-bandeau button:focus-visible { opacity: 1; background: rgba(128, 128, 128, 0.22); }
+.saison-fx { position: fixed; inset: 0; z-index: 35; pointer-events: none; overflow: hidden; }
+.saison-fx i { position: absolute; left: var(--x); width: var(--s); height: var(--s); opacity: var(--o); will-change: transform; }
+.saison-tombe i { top: -24px; animation: saison-tombe var(--d) linear var(--dl) infinite; }
+.saison-monte i { bottom: -24px; animation: saison-monte var(--d) linear var(--dl) infinite; }
+@keyframes saison-tombe { 0% { transform: translate3d(0, 0, 0) rotate(0deg); } 50% { transform: translate3d(var(--dr), 55vh, 0) rotate(160deg); } 100% { transform: translate3d(0, 112vh, 0) rotate(320deg); } }
+@keyframes saison-monte { 0% { transform: translate3d(0, 0, 0) scale(0.8); } 50% { transform: translate3d(var(--dr), -55vh, 0) scale(1); } 100% { transform: translate3d(0, -112vh, 0) scale(0.8); } }
+@media (max-width: 700px) { .saison-bandeau .l { display: none; } .saison-bandeau .s { display: inline; } .saison-bandeau p { padding: 0 40px; } }
+@media (prefers-reduced-motion: reduce) { .saison-fx { display: none; } .saison .hero-band::before, .saison .hero-band::after, .saison .site-header::after, .saison .site-header::before { animation: none !important; } }
+@media print { .saison-bandeau, .saison-fx { display: none !important; } html.saison body { padding-top: 0; } }
