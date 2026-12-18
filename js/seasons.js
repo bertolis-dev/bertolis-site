@@ -46,7 +46,7 @@
   var base = (function () {
     var s = document.currentScript; return s ? s.src.replace(/js\/seasons\.js.*$/, '') : '';
   })();
-  var version = '?v=12';
+  var version = '?v=13';
   function css(nom) {
     var l = document.createElement('link');
     l.rel = 'stylesheet'; l.href = base + 'css/saisons/' + nom + '.css' + version;
