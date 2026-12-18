@@ -46,7 +46,7 @@
   var base = (function () {
     var s = document.currentScript; return s ? s.src.replace(/js\/seasons\.js.*$/, '') : '';
   })();
-  var version = '?v=5';
+  var version = '?v=11';
   function css(nom) {
     var l = document.createElement('link');
     l.rel = 'stylesheet'; l.href = base + 'css/saisons/' + nom + '.css' + version;
@@ -56,6 +56,11 @@
   var themeLink = css(t);
 
   function monter() {
+    var logos = document.querySelectorAll('img.logo-img');
+    for (var k = 0; k < logos.length; k++) {
+      var img = logos[k], w = document.createElement('span');
+      w.className = 'logo-chapeau'; img.parentNode.insertBefore(w, img); w.appendChild(img);
+    }
     var cfg = themes[t], txt = cfg.texte();
     var bandeau = document.createElement('div');
     bandeau.className = 'saison-bandeau';

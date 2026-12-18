@@ -16,4 +16,24 @@ html.saison-sans-bandeau .saison-bandeau { display: none; }
 @keyframes saison-monte { 0% { transform: translate3d(0, 0, 0) scale(0.8); } 50% { transform: translate3d(var(--dr), -55vh, 0) scale(1); } 100% { transform: translate3d(0, -112vh, 0) scale(0.8); } }
 @media (max-width: 700px) { .saison-bandeau .l { display: none; } .saison-bandeau .s { display: inline; } .saison-bandeau p { padding: 0 40px; } }
 @media (prefers-reduced-motion: reduce) { .saison-fx { display: none; } .saison .hero-band::before, .saison .hero-band::after, .saison .site-header::after, .saison .site-header::before { animation: none !important; } }
+/* neutralise le quadrillage du bandeau d'accueil avant que le thème ne place son propre décor */
+.saison .hero-band::after { inset: auto; -webkit-mask: none; mask: none; background-image: none; }
 @media print { .saison-bandeau, .saison-fx { display: none !important; } html.saison body { padding-top: 0; } }
+
+
+/* chapeau posé sur le B du logo (le JS enveloppe chaque logo dans .logo-chapeau) */
+.logo-chapeau { position: relative; display: inline-block; line-height: 0; vertical-align: top; }
+.saison .logo-chapeau::before { content: ""; position: absolute; left: 9.9%; bottom: 91.5%; width: 28%; aspect-ratio: 100 / 62; transform: translateX(-50%) rotate(var(--chapeau-rot, 0deg)); transform-origin: 50% 100%; background: var(--chapeau) center bottom / contain no-repeat; pointer-events: none; z-index: 3; }
+.saison .site-header .container { height: 72px; }
+.saison .site-header .logo-chapeau { margin-top: 20px; }
+.saison .site-footer .logo-chapeau { margin-top: 30px; }
+.saison .subnav { top: 72px; }
+.saison .cta-band { position: relative; overflow: hidden; }
+.saison .cta-band > .container { position: relative; z-index: 1; }
+.saison .site-header::before, .saison .cta-band::before, .saison .cta-band::after { content: ""; position: absolute; pointer-events: none; }
+@media (max-width: 1100px) { .saison .site-header .container { height: 64px; } .saison .subnav { top: 64px; } .saison .site-header .logo-chapeau { margin-top: 14px; } }
+@media (max-width: 760px) { .saison .cta-band::before, .saison .cta-band::after { display: none; } }
+@keyframes saison-vol { 0% { transform: translate3d(-80px, 0, 0); } 25% { transform: translate3d(26vw, 34px, 0); } 50% { transform: translate3d(52vw, -6px, 0); } 75% { transform: translate3d(78vw, 38px, 0); } 100% { transform: translate3d(calc(100vw + 80px), 8px, 0); } }
+@keyframes saison-bat { from { background-position: 0 0; } to { background-position: -200% 0; } }
+@keyframes saison-flotte { from { transform: translateY(-8px); } to { transform: translateY(8px); } }
+@media (prefers-reduced-motion: reduce) { .saison .cta-band::before, .saison .cta-band::after { animation: none !important; } }
