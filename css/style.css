@@ -1831,3 +1831,17 @@ h1, h2, h3, h4 { font-family: var(--font-title); font-weight: 600; letter-spacin
 .main-nav a, .main-nav .nav-cta { white-space: nowrap; }
 @media (max-width: 1100px) { .logo-slot img.logo-img { height: 26px; } .site-header .container { gap: 18px; } .main-nav__links { gap: 16px; } }
 @media (min-width: 761px) and (max-width: 900px) { .logo-slot img.logo-img { height: 24px; } .site-header .container { gap: 12px; } .main-nav__links { gap: 10px; } .main-nav__links a { font-size: 13px; } .nav-cta.btn { padding-left: 14px; padding-right: 14px; font-size: 13px; } }
+
+/* Impression : pas de menu ni de bouton flottant, tout le contenu visible, fonds clairs, adresses des liens. */
+@media print {
+  .site-header, .subnav, .hamburger, .mobile-nav, .mobile-contact-cta, .skip-link, .site-footer .footer-col ul, .scroll-hint { display: none !important; }
+  *, *::before, *::after { opacity: 1 !important; transform: none !important; animation: none !important; transition: none !important; box-shadow: none !important; }
+  body { background: #fff !important; color: #111 !important; }
+  .hero-band, .band--marine, .band--sand, .cta-band, .site-footer { background: #fff !important; color: #111 !important; }
+  .hero-band::before, .hero-band::after, .band::before, .band::after { display: none !important; }
+  h1, h2, h3, h4, p, li, .eyebrow { color: #111 !important; }
+  a { color: #111 !important; text-decoration: underline; }
+  .article a[href^="http"]::after, .prose-row a[href^="http"]::after { content: " (" attr(href) ")"; font-size: 0.85em; word-break: break-all; }
+  img { max-width: 100% !important; break-inside: avoid; }
+  section, .card, .feature-card, .pillar, .step { break-inside: avoid; }
+}

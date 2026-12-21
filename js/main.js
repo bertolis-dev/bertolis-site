@@ -61,9 +61,19 @@ function initScrollReveal() {
     function (entries) {
       entries.forEach(function (entry) {
         if (entry.isIntersecting) {
-          entry.target.style.opacity = "1";
-          entry.target.style.transform = "translateY(0)";
-          io.unobserve(entry.target);
+          var el = entry.target;
+          el.style.opacity = "1";
+          el.style.transform = "translateY(0)";
+          io.unobserve(el);
+          // Une fois apparu, on rend la main a la feuille de style : sinon les styles inline
+          // l'emportent et les effets de survol (carte qui se souleve) ne fonctionnent plus.
+          var delay = parseInt(el.style.transitionDelay, 10) || 0;
+          setTimeout(function () {
+            el.style.opacity = "";
+            el.style.transform = "";
+            el.style.transition = "";
+            el.style.transitionDelay = "";
+          }, 700 + delay + 80);
         }
       });
     },
