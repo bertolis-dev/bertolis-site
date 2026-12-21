@@ -721,7 +721,7 @@ a.feature-card { display: block; text-decoration: none; color: inherit; }
 }
 .footer-top .logo-text { color: var(--cream); }
 .footer-tagline { margin-top: 16px; font-size: 14.5px; line-height: 1.7; color: rgba(250, 248, 243, 0.62); max-width: 34ch; }
-.footer-col h4 {
+.footer-col h2 {
   font-family: var(--font-label);
   font-size: 12px;
   letter-spacing: 0.12em;
@@ -1499,7 +1499,7 @@ a.feature-card:hover { background: #ebebef; }
 .logo-wordmark--footer .logo-wordmark__b { color: inherit; }
 .footer-tagline { color: var(--ink-3); font-size: 13px; line-height: 1.6; }
 .footer-tagline a { border-bottom: 0 !important; color: var(--ink-2); }
-.footer-col h4 { font-family: var(--font-body); font-size: 12px; letter-spacing: 0; text-transform: none; color: var(--ink); font-weight: 600; margin-bottom: 12px; }
+.footer-col h2 { font-family: var(--font-body); font-size: 12px; letter-spacing: 0; text-transform: none; color: var(--ink); font-weight: 600; margin-bottom: 12px; }
 .footer-col ul { gap: 9px; }
 .footer-col a { font-size: 13px; color: var(--ink-3); }
 .footer-col a:hover, .footer-tagline a:hover { color: var(--ink); text-decoration: underline; }
@@ -1661,7 +1661,7 @@ a.feature-card:hover { background: #ece2cb; }
 .logo-wordmark--footer .logo-wordmark__b { color: var(--gold-light); }
 .footer-tagline { color: rgba(251, 248, 241, 0.72); }
 .footer-tagline a { color: var(--gold-light); }
-.footer-col h4 { color: var(--gold-light); }
+.footer-col h2 { color: var(--gold-light); }
 .footer-col a { color: rgba(251, 248, 241, 0.82); }
 .footer-col a:hover, .footer-tagline a:hover, .footer-bottom a:hover { color: var(--gold-light); }
 .footer-bottom { border-top-color: rgba(251, 248, 241, 0.16); color: rgba(251, 248, 241, 0.7); }
