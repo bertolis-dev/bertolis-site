@@ -1845,3 +1845,9 @@ h1, h2, h3, h4 { font-family: var(--font-title); font-weight: 600; letter-spacin
   img { max-width: 100% !important; break-inside: avoid; }
   section, .card, .feature-card, .pillar, .step { break-inside: avoid; }
 }
+
+/* Cibles tactiles : zones cliquables agrandies sans changer la mise en page. */
+.logo-slot { padding: 9px 0; margin: -9px 0; }
+.subnav__links a { padding: 12px 0; }
+.subnav__cta.btn { padding-top: 9px; padding-bottom: 9px; }
+.hero-panel__list a { display: inline-block; padding: 5px 0; margin: -5px 0; }
