@@ -46,10 +46,14 @@
   var base = (function () {
     var s = document.currentScript; return s ? s.src.replace(/js\/seasons\.js.*$/, '') : '';
   })();
-  var version = '?v=13';
+  var version = '?v=14';
+  // Feuilles de style ajoutees par le parseur (document.write) : elles bloquent le premier affichage,
+  // donc la page apparait directement habillee, sans decalage de mise en page.
   function css(nom) {
+    var href = base + 'css/saisons/' + nom + '.css' + version;
+    if (document.readyState === 'loading') { document.write('<link rel="stylesheet" href="' + href + '">'); return null; }
     var l = document.createElement('link');
-    l.rel = 'stylesheet'; l.href = base + 'css/saisons/' + nom + '.css' + version;
+    l.rel = 'stylesheet'; l.href = href;
     document.head.appendChild(l); return l;
   }
   css('base');
