@@ -57,8 +57,8 @@
 <link rel="preload" href="assets/fonts/fraunces-v38-latin-variable.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/public-sans-v21-latin-variable.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="css/fonts.css?v=1">
-<link rel="stylesheet" href="css/style.css?v=40">
-<script src="js/seasons.js?v=14"></script>
+<link rel="stylesheet" href="css/style.css?v=41">
+<script src="js/seasons.js?v=15"></script>
 </head>
 <body>
 
@@ -102,79 +102,80 @@
 
 <main id="main">
 
-  <section class="hero-band">
-    <div class="container hero">
-      <div>
-        <p class="eyebrow eyebrow--on-dark">Applications métier sur mesure &amp; assistance administrative</p>
-        <h1>Moins de saisies, moins de paperasse : des outils faits pour votre entreprise</h1>
-        <p class="hero__intro">Bertolis crée des applications sur mesure et prend en charge une partie de vos démarches administratives. Nous travaillons pour les entreprises et les associations qui n'ont pas de service informatique. Vous échangez directement avec la personne qui connaît votre dossier, et nos prix sont affichés.</p>
-        <div class="btn-row">
-          <a href="contact.html" class="btn btn--gold">Nous parler de votre besoin</a>
-          <a href="offres.html" class="btn btn--outline-cream">Voir les offres et tarifs</a>
-        </div>
-        <p class="hero__note">Réponse sous 24 heures ouvrées · Tarifs publics · Un seul interlocuteur</p>
+  <section class="hero-band home-hero">
+    <div class="container home-hero__in">
+      <h1>Moins de paperasse.<br>Des outils faits pour vous.</h1>
+      <p class="home-hero__lead">Applications métier sur mesure et assistance administrative, pour les structures sans service informatique.</p>
+      <div class="home-actions">
+        <a href="contact.html" class="btn btn--gold">Parler de votre besoin</a>
+        <a href="offres.html" class="home-link">Voir les tarifs <span aria-hidden="true">›</span></a>
       </div>
-      <div class="hero__montage">
-        <figure class="montage__shot montage__shot--back">
-          <div class="browser-chrome__bar" aria-hidden="true"><span class="browser-chrome__dot browser-chrome__dot--red"></span><span class="browser-chrome__dot browser-chrome__dot--yellow"></span><span class="browser-chrome__dot browser-chrome__dot--green"></span></div>
-          <img src="assets/nexus-rh/tableau-de-bord.webp" alt="Tableau de bord Nexus RH : centre d'action, accès rapides et indicateurs de l'effectif." width="1100" height="578">
-        </figure>
-        <figure class="montage__shot montage__shot--front">
-          <div class="browser-chrome__bar" aria-hidden="true"><span class="browser-chrome__dot browser-chrome__dot--red"></span><span class="browser-chrome__dot browser-chrome__dot--yellow"></span><span class="browser-chrome__dot browser-chrome__dot--green"></span></div>
-          <img src="assets/gestion/dashboard.webp" alt="Tableau de bord Nexus Gestion : trésorerie, créances clients, liste À faire" width="1280" height="760">
-        </figure>
-      </div>
+      <p class="home-hero__note">Réponse sous 24 heures ouvrées · Un seul interlocuteur</p>
+      <figure class="home-hero__shot">
+        <picture>
+          <source media="(max-width: 700px)" srcset="assets/gestion/mobile-accueil.webp" width="600" height="1108">
+          <img src="assets/gestion/dashboard.webp" alt="Accueil de Nexus Gestion : trésorerie, créances clients et résultat estimé, sur des données de démonstration." width="1280" height="760" fetchpriority="high">
+        </picture>
+      </figure>
     </div>
   </section>
 
-  <section class="container band band--tight">
-    <div class="band-head band-head--wide">
-      <h2>Vous êtes dans l'un de ces cas ?</h2>
-    </div>
-    <div class="feature-grid">
-      <a href="developpement-sur-mesure.html" class="feature-card">
-        <h3>Mes équipes ressaisissent les mêmes données dans plusieurs fichiers</h3>
-        <p>Une application sur mesure relie vos outils et supprime les doubles saisies.</p>
-        <span class="link-arrow">Développement sur mesure
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-        </span>
-      </a>
-      <a href="assistance-administrative.html" class="feature-card">
-        <h3>Les démarches administratives me prennent mes soirées</h3>
-        <p>Nous reprenons le suivi de dossiers, les déclarations et le classement des documents.</p>
-        <span class="link-arrow">Assistance administrative
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-        </span>
-      </a>
-      <a href="nexus-rh.html" class="feature-card">
-        <h3>Je gère les congés, les notes de frais et la paie à la main</h3>
-        <p>Nexus RH réunit ces tâches dans un seul outil, avec des modules à la carte.</p>
-        <span class="link-arrow">Nexus RH
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-        </span>
-      </a>
-      <a href="nexus-gestion.html" class="feature-card">
-        <h3>Je fais mes factures sur Excel et je ne suis pas sûr d'être en règle</h3>
-        <p>Nexus Gestion produit des factures conformes et tient votre comptabilité sans jargon.</p>
-        <span class="link-arrow">Nexus Gestion
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-        </span>
-      </a>
-      <a href="sur-mesure-ou-logiciel.html" class="feature-card">
-        <h3>Je ne sais pas si un logiciel du marché suffirait</h3>
-        <p>Notre guide vous aide à décider avant de dépenser, sans parti pris.</p>
-        <span class="link-arrow">Lire le guide
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-        </span>
-      </a>
-      <a href="formation.html" class="feature-card">
-        <h3>Je voudrais comprendre mes chiffres ou mieux utiliser Excel</h3>
-        <p>Des séances courtes, sur vos propres fichiers, en visioconférence.</p>
-        <span class="link-arrow">Formation
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-        </span>
-      </a>
-    </div>
+  <section class="home-tiles" aria-label="Nos logiciels">
+    <article class="home-tile home-tile--light">
+      <h2>Nexus RH</h2>
+      <p class="home-tile__sub">Congés, paie et notes de frais, au même endroit.</p>
+      <p class="home-tile__price">Dès 2,90 € par salarié et par mois</p>
+      <div class="home-actions">
+        <a href="nexus-rh.html" class="btn btn--gold">Découvrir Nexus RH</a>
+        <a href="https://www.nexus-rh.com" target="_blank" rel="noopener" class="home-link">nexus-rh.com ↗</a>
+      </div>
+      <picture>
+        <source media="(max-width: 700px)" srcset="assets/nexus-rh/centre-action-mobile.webp" width="920" height="608">
+        <img src="assets/nexus-rh/tableau-de-bord.webp" alt="Tableau de bord Nexus RH : demandes à valider et accès rapides." width="1100" height="578" loading="lazy">
+      </picture>
+    </article>
+    <article class="home-tile home-tile--dark">
+      <h2>Nexus Gestion</h2>
+      <p class="home-tile__sub">La comptabilité de votre TPE, sans jargon.</p>
+      <p class="home-tile__price">0 € pour les micro-entrepreneurs</p>
+      <div class="home-actions">
+        <a href="nexus-gestion.html" class="btn btn--gold">Découvrir Nexus Gestion</a>
+        <a href="https://bertolis-dev.github.io/nexus-gestion/app/" target="_blank" rel="noopener" class="home-link">Voir l'application ↗</a>
+      </div>
+      <picture>
+        <source media="(max-width: 700px)" srcset="assets/gestion/factures-mobile.webp" width="1000" height="684">
+        <img src="assets/gestion/factures.webp" alt="Factures dans Nexus Gestion : montants à échoir et en retard." width="1280" height="800" loading="lazy">
+      </picture>
+    </article>
+  </section>
+
+  <section class="home-tiles" aria-label="Nos services">
+    <article class="home-tile home-tile--photo">
+      <img class="home-tile__bg" src="assets/photos/code-ecran.webp" alt="" width="1200" height="900" loading="lazy">
+      <h2>Sur mesure</h2>
+      <p class="home-tile__sub">Une application construite autour de votre façon de travailler.</p>
+      <p class="home-tile__price">Cadrage 450 €, développement dès 2 500 €</p>
+      <div class="home-actions"><a href="developpement-sur-mesure.html" class="btn btn--gold">En savoir plus<span class="visually-hidden"> sur le développement sur mesure</span></a></div>
+    </article>
+    <article class="home-tile home-tile--photo">
+      <img class="home-tile__bg" src="assets/photos/agenda.webp" alt="" width="1200" height="900" loading="lazy">
+      <h2>Assistance administrative</h2>
+      <p class="home-tile__sub">Vos démarches courantes, prises en charge.</p>
+      <p class="home-tile__price">Dès 175 € par mois</p>
+      <div class="home-actions"><a href="assistance-administrative.html" class="btn btn--gold">En savoir plus<span class="visually-hidden"> sur l'assistance administrative</span></a></div>
+    </article>
+  </section>
+
+  <section class="container band home-section">
+    <h2 class="home-title">Vous êtes dans l'un de ces cas&nbsp;?</h2>
+    <ul class="home-cases">
+        <li><a href="developpement-sur-mesure.html"><span class="home-cases__q">Mes équipes ressaisissent les mêmes données</span><span class="home-cases__to">Sur mesure <span aria-hidden="true">›</span></span></a></li>
+        <li><a href="assistance-administrative.html"><span class="home-cases__q">Les démarches me prennent mes soirées</span><span class="home-cases__to">Assistance <span aria-hidden="true">›</span></span></a></li>
+        <li><a href="nexus-rh.html"><span class="home-cases__q">Je gère les congés et la paie à la main</span><span class="home-cases__to">Nexus RH <span aria-hidden="true">›</span></span></a></li>
+        <li><a href="nexus-gestion.html"><span class="home-cases__q">Je fais mes factures sur Excel</span><span class="home-cases__to">Nexus Gestion <span aria-hidden="true">›</span></span></a></li>
+        <li><a href="sur-mesure-ou-logiciel.html"><span class="home-cases__q">Un logiciel du marché suffirait-il ?</span><span class="home-cases__to">Le guide <span aria-hidden="true">›</span></span></a></li>
+        <li><a href="formation.html"><span class="home-cases__q">Je veux mieux comprendre mes chiffres</span><span class="home-cases__to">Formation <span aria-hidden="true">›</span></span></a></li>
+    </ul>
   </section>
 
   <!-- B.5 — Bandeau "Ils nous font confiance" : à activer une fois les autorisations écrites obtenues.
@@ -188,26 +189,20 @@
   </section>
   -->
 
-  <section class="container band band--tight">
-    <div class="band-head band-head--wide">
-      <h2>Quelques applications que nous avons livrées</h2>
-      <p>Une PME de distribution, un bureau de coordination SPS, un club de plongée associatif. Les schémas montrent le type d'application ; ils ne reprennent aucune donnée de nos clients.</p>
-    </div>
-    <div class="feature-grid">
-      <a href="realisations.html#seven-sept" class="feature-card feature-card--thumb">
-        <div class="feature-card__thumb"><svg viewBox="0 0 320 160" role="img" aria-label="Schéma : sept applications reliées entre elles" fill="none">
+  <section class="container band home-section">
+    <h2 class="home-title">Des applications déjà livrées</h2>
+    <div class="home-reals">
+        <a href="realisations.html#seven-sept" class="home-real">
+          <span class="home-real__art"><svg viewBox="0 0 320 160" role="img" aria-label="Schéma : sept applications reliées entre elles" fill="none">
 <line x1="160" y1="80" x2="160.0" y2="28.0" stroke="rgba(250,248,243,0.55)" stroke-width="1" stroke-dasharray="3 3"/><line x1="160" y1="80" x2="236.6" y2="47.6" stroke="rgba(250,248,243,0.55)" stroke-width="1" stroke-dasharray="3 3"/><line x1="160" y1="80" x2="255.5" y2="91.6" stroke="rgba(250,248,243,0.55)" stroke-width="1" stroke-dasharray="3 3"/><line x1="160" y1="80" x2="202.5" y2="126.9" stroke="rgba(250,248,243,0.55)" stroke-width="1" stroke-dasharray="3 3"/><line x1="160" y1="80" x2="117.5" y2="126.9" stroke="rgba(250,248,243,0.55)" stroke-width="1" stroke-dasharray="3 3"/><line x1="160" y1="80" x2="64.5" y2="91.6" stroke="rgba(250,248,243,0.55)" stroke-width="1" stroke-dasharray="3 3"/><line x1="160" y1="80" x2="83.4" y2="47.6" stroke="rgba(250,248,243,0.55)" stroke-width="1" stroke-dasharray="3 3"/>
 <rect x="145.0" y="18.0" width="30" height="20" rx="3" fill="#1c2740" stroke="#d8b569" stroke-width="1.3"/><line x1="151.0" y1="25.0" x2="169.0" y2="25.0" stroke="rgba(250,248,243,0.55)"/><line x1="151.0" y1="31.0" x2="163.0" y2="31.0" stroke="rgba(250,248,243,0.55)"/><rect x="221.6" y="37.6" width="30" height="20" rx="3" fill="#1c2740" stroke="#d8b569" stroke-width="1.3"/><line x1="227.6" y1="44.6" x2="245.6" y2="44.6" stroke="rgba(250,248,243,0.55)"/><line x1="227.6" y1="50.6" x2="239.6" y2="50.6" stroke="rgba(250,248,243,0.55)"/><rect x="240.5" y="81.6" width="30" height="20" rx="3" fill="#1c2740" stroke="#d8b569" stroke-width="1.3"/><line x1="246.5" y1="88.6" x2="264.5" y2="88.6" stroke="rgba(250,248,243,0.55)"/><line x1="246.5" y1="94.6" x2="258.5" y2="94.6" stroke="rgba(250,248,243,0.55)"/><rect x="187.5" y="116.9" width="30" height="20" rx="3" fill="#1c2740" stroke="#d8b569" stroke-width="1.3"/><line x1="193.5" y1="123.9" x2="211.5" y2="123.9" stroke="rgba(250,248,243,0.55)"/><line x1="193.5" y1="129.9" x2="205.5" y2="129.9" stroke="rgba(250,248,243,0.55)"/><rect x="102.5" y="116.9" width="30" height="20" rx="3" fill="#1c2740" stroke="#d8b569" stroke-width="1.3"/><line x1="108.5" y1="123.9" x2="126.5" y2="123.9" stroke="rgba(250,248,243,0.55)"/><line x1="108.5" y1="129.9" x2="120.5" y2="129.9" stroke="rgba(250,248,243,0.55)"/><rect x="49.5" y="81.6" width="30" height="20" rx="3" fill="#1c2740" stroke="#d8b569" stroke-width="1.3"/><line x1="55.5" y1="88.6" x2="73.5" y2="88.6" stroke="rgba(250,248,243,0.55)"/><line x1="55.5" y1="94.6" x2="67.5" y2="94.6" stroke="rgba(250,248,243,0.55)"/><rect x="68.4" y="37.6" width="30" height="20" rx="3" fill="#1c2740" stroke="#d8b569" stroke-width="1.3"/><line x1="74.4" y1="44.6" x2="92.4" y2="44.6" stroke="rgba(250,248,243,0.55)"/><line x1="74.4" y1="50.6" x2="86.4" y2="50.6" stroke="rgba(250,248,243,0.55)"/>
 <circle cx="160" cy="80" r="15" fill="#d8b569"/><text x="160" y="85" text-anchor="middle" font-family="Fraunces,serif" font-size="14" font-weight="700" fill="#141b28">7</text>
-</svg></div>
-        <h3>Seven Sept</h3>
-        <p>Sept applications interconnectées pour piloter la distribution vidéo, de la vente à la logistique.</p>
-        <span class="link-arrow">Voir le cas
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-        </span>
-      </a>
-      <a href="realisations.html#ag-prevention" class="feature-card feature-card--thumb">
-        <div class="feature-card__thumb"><svg viewBox="0 0 320 160" role="img" aria-label="Schéma : une application sur ordinateur et sur mobile, hébergée sur Azure" fill="none">
+</svg></span>
+          <strong>Seven Sept</strong>
+          <span>Sept applications reliées, de la vente à la logistique.</span>
+        </a>
+        <a href="realisations.html#ag-prevention" class="home-real">
+          <span class="home-real__art"><svg viewBox="0 0 320 160" role="img" aria-label="Schéma : une application sur ordinateur et sur mobile, hébergée sur Azure" fill="none">
 <rect x="34" y="34" width="150" height="96" rx="5" fill="#1c2740" stroke="#d8b569" stroke-width="1.4"/>
 <line x1="34" y1="50" x2="184" y2="50" stroke="rgba(250,248,243,0.55)"/>
 <rect x="46" y="60" width="60" height="8" rx="2" fill="#d8b569" opacity=".85"/>
@@ -215,179 +210,45 @@
 <rect x="226" y="24" width="56" height="112" rx="9" fill="#1c2740" stroke="#d8b569" stroke-width="1.4"/>
 <rect x="236" y="42" width="36" height="8" rx="2" fill="#d8b569" opacity=".85"/><rect x="236" y="58" width="36" height="26" rx="2" fill="rgba(250,248,243,0.55)" opacity=".35"/><rect x="236" y="92" width="36" height="6" rx="2" fill="rgba(250,248,243,0.55)" opacity=".5"/><rect x="236" y="104" width="24" height="6" rx="2" fill="rgba(250,248,243,0.55)" opacity=".5"/>
 <path d="M184 82 H226" stroke="#d8b569" stroke-width="1.3" stroke-dasharray="4 3"/>
-</svg></div>
-        <h3>AG Prévention</h3>
-        <p>Une application métier en production sur Azure, du bureau au chantier.</p>
-        <span class="link-arrow">Voir le cas
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-        </span>
-      </a>
-      <a href="realisations.html#tortues-geantes" class="feature-card feature-card--thumb">
-        <div class="feature-card__thumb"><svg viewBox="0 0 320 160" role="img" aria-label="Schéma : une application mobile de club avec liste de membres" fill="none">
+</svg></span>
+          <strong>AG Prévention</strong>
+          <span>Une application métier, du bureau au chantier.</span>
+        </a>
+        <a href="realisations.html#tortues-geantes" class="home-real">
+          <span class="home-real__art"><svg viewBox="0 0 320 160" role="img" aria-label="Schéma : une application mobile de club avec liste de membres" fill="none">
 <rect x="116" y="12" width="88" height="136" rx="12" fill="#1c2740" stroke="#d8b569" stroke-width="1.5"/>
 <rect x="128" y="26" width="64" height="10" rx="2" fill="#d8b569" opacity=".85"/>
 <circle cx="138" cy="54" r="7" fill="rgba(250,248,243,0.55)" opacity=".5"/><rect x="152" y="49" width="40" height="5" rx="2" fill="rgba(250,248,243,0.55)" opacity=".6"/><rect x="152" y="58" width="26" height="4" rx="2" fill="rgba(250,248,243,0.55)" opacity=".35"/><circle cx="138" cy="80" r="7" fill="rgba(250,248,243,0.55)" opacity=".5"/><rect x="152" y="75" width="40" height="5" rx="2" fill="rgba(250,248,243,0.55)" opacity=".6"/><rect x="152" y="84" width="26" height="4" rx="2" fill="rgba(250,248,243,0.55)" opacity=".35"/><circle cx="138" cy="106" r="7" fill="rgba(250,248,243,0.55)" opacity=".5"/><rect x="152" y="101" width="40" height="5" rx="2" fill="rgba(250,248,243,0.55)" opacity=".6"/><rect x="152" y="110" width="26" height="4" rx="2" fill="rgba(250,248,243,0.55)" opacity=".35"/>
 <path d="M252 56 l22 8 v16 c0 14 -10 24 -22 28 c-12 -4 -22 -14 -22 -28 v-16 z" stroke="#d8b569" stroke-width="1.5" fill="none"/><path d="M243 82 l7 7 l12 -13" stroke="#d8b569" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <circle cx="64" cy="64" r="10" stroke="rgba(250,248,243,0.55)"/><circle cx="64" cy="94" r="10" stroke="rgba(250,248,243,0.55)"/><path d="M74 64 H116 M74 94 H116" stroke="#d8b569" stroke-width="1.2" stroke-dasharray="4 3"/>
-</svg></div>
-        <h3>Les Tortues Géantes</h3>
-        <p>Une application mobile pour la vie d'un club associatif, adhésions et sécurité comprises.</p>
-        <span class="link-arrow">Voir le cas
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-        </span>
-      </a>
-    </div>
-  </section>
-
-  <section class="container band">
-    <div class="band-head band-head--wide">
-      <h2>Ce que nous faisons</h2>
-      <p>Beaucoup de petites structures perdent du temps avec des outils mal adaptés, ou sur des tâches qui pourraient être allégées. Nous intervenons des deux côtés : nous construisons l'outil, ou nous prenons la tâche en charge.</p>
-    </div>
-    <div class="two-up">
-      <div class="two-up__item">
-        <div class="two-up__art two-up__art--photo"><img src="assets/photos/code-ecran.webp" alt="" width="1200" height="900" loading="lazy"></div>
-        <h3>Développement sur mesure</h3>
-        <p>Une application construite autour de votre façon de travailler : portail de pilotage, application mobile installable, traitement automatique de vos fichiers, liaison avec vos logiciels actuels. Un socle technique déjà éprouvé nous permet de livrer vite et à un coût raisonnable : un cadrage à 450 €, puis un développement à partir de 2 500 €.</p>
-        <a href="developpement-sur-mesure.html" class="link-arrow">Voir le détail et les tarifs
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+</svg></span>
+          <strong>Les Tortues Géantes</strong>
+          <span>L'application mobile d'un club associatif.</span>
         </a>
-      </div>
-      <div class="two-up__item">
-        <div class="two-up__art two-up__art--photo"><img src="assets/photos/agenda.webp" alt="" width="1200" height="900" loading="lazy"></div>
-        <h3>Assistance administrative</h3>
-        <p>Un appui concret sur vos démarches courantes : suivi de dossiers, déclarations, relations avec les organismes, classement des documents. En forfait mensuel à partir de 175 €, ou à l'heure (70 €) pour un coup de main ponctuel, sans engagement de durée imposé.</p>
-        <a href="assistance-administrative.html" class="link-arrow">Voir le détail et les tarifs
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-        </a>
-      </div>
     </div>
+    <p class="home-small">Les schémas montrent le type d'application ; ils ne reprennent aucune donnée de nos clients.</p>
   </section>
 
-  <section class="photo-band" aria-label="Notre approche">
-    <img src="assets/photos/bandeau-bureau.webp" alt="" width="1800" height="771" loading="lazy">
-    <div class="photo-band__text">
-      <p>Un seul interlocuteur, du premier échange au suivi.</p>
-      <a href="contact.html" class="btn btn--gold">Nous parler de votre besoin</a>
-    </div>
-  </section>
-
-  <section class="band band--marine">
+  <section class="band band--marine home-section">
     <div class="container">
-      <h2 style="max-width:22ch; margin-bottom:52px;">Comment se passe un projet</h2>
-      <div class="steps">
+      <h2 class="home-title">Comment se passe un projet</h2>
+      <div class="steps home-steps">
         <div class="step">
           <img class="step__art" src="assets/illustrations/step1-dark.svg" alt="" width="150" height="110" loading="lazy">
           <h3>1. Écoute</h3>
-          <p>Nous commençons par comprendre comment vous travaillez : vos process, vos outils actuels, ce qui vous fait perdre du temps. Un besoin mal cadré donne une solution à moitié utile.</p>
+          <p>Nous regardons comment vous travaillez et ce qui vous fait perdre du temps.</p>
         </div>
         <div class="step">
           <img class="step__art" src="assets/illustrations/step2-dark.svg" alt="" width="150" height="110" loading="lazy">
           <h3>2. Conception</h3>
-          <p>Nous construisons un outil ou un accompagnement adapté à votre organisation telle qu'elle est, et non un modèle générique qu'il faudrait vous faire entrer de force.</p>
+          <p>Nous construisons la réponse adaptée à votre organisation, testée avant livraison.</p>
         </div>
         <div class="step">
           <img class="step__art" src="assets/illustrations/step3-dark.svg" alt="" width="150" height="110" loading="lazy">
-          <h3>3. Déploiement &amp; suivi</h3>
-          <p>Nous prenons l'outil en main avec vos équipes, puis nous restons disponibles : ajustements, évolutions, questions qui arrivent une fois l'outil utilisé. Notre rôle ne s'arrête pas à la livraison.</p>
+          <h3>3. Suivi</h3>
+          <p>Prise en main avec vos équipes, puis ajustements dans la durée.</p>
         </div>
       </div>
-    </div>
-  </section>
-
-  <section class="container band band--tight">
-    <div class="band-head"><h2>Nos principes</h2></div>
-    <div class="card-grid">
-      <div class="card">
-        <h3>Des écrans lisibles</h3>
-        <p>Des interfaces lisibles et une documentation simple : un outil que personne ne comprend finit contourné ou abandonné.</p>
-      </div>
-      <div class="card">
-        <h3>Une personne qui répond</h3>
-        <p>Vous parlez à la personne qui connaît votre dossier, pas à un standard. Cela compte quand l'outil touche à la paie ou aux congés de vos salariés.</p>
-      </div>
-      <div class="card">
-        <h3>Testé avant livraison</h3>
-        <p>Chaque solution est testée avant d'arriver chez vous. Nous ne livrons pas une version instable pour tenir un délai, que ce soit pour du sur mesure ou pour Nexus RH et Nexus Gestion.</p>
-      </div>
-    </div>
-  </section>
-
-  <section class="container band band--gold-pale">
-    <div class="band-head band-head--wide">
-      <h2>Nos deux logiciels</h2>
-      <p>Ils sont nés de nos projets sur mesure : un SIRH et un logiciel de comptabilité, conçus pour fonctionner ensemble.</p>
-    </div>
-    <div class="product-grid">
-      <article class="product-card">
-        <div class="product-card__shot">
-          <div class="detail-shot"><div class="browser-chrome__bar" aria-hidden="true"><span class="browser-chrome__dot browser-chrome__dot--red"></span><span class="browser-chrome__dot browser-chrome__dot--yellow"></span><span class="browser-chrome__dot browser-chrome__dot--green"></span></div><img src="assets/nexus-rh/tableau-de-bord.webp" alt="Tableau de bord Nexus RH : centre d'action, accès rapides et indicateurs de l'effectif." width="1100" height="578" loading="lazy"></div>
-        </div>
-        <div class="product-card__body">
-          <p class="product-card__tag">SIRH</p>
-          <h3>Nexus RH</h3>
-          <p>Congés, planning, paie, notes de frais et tickets restaurant dans un seul outil, installable sur PC, iPhone et Android. Chaque module s'active séparément, le tarif est affiché et il n'y a pas d'engagement de durée.</p>
-          <div class="mini-stats">
-            <div class="mini-stat"><strong>9</strong><span>modules RH à la carte</span></div>
-            <div class="mini-stat"><strong>0</strong><span>engagement de durée</span></div>
-          </div>
-          <div class="product-card__foot">
-            <div class="btn-row" style="margin-top:0;">
-              <a href="nexus-rh.html" class="btn btn--gold">Découvrir Nexus RH</a>
-              <a href="https://www.nexus-rh.com" target="_blank" rel="noopener" class="btn btn--outline-marine">nexus-rh.com ↗</a>
-            </div>
-          </div>
-        </div>
-      </article>
-      <article class="product-card">
-        <div class="product-card__shot">
-          <div class="detail-shot"><div class="browser-chrome__bar" aria-hidden="true"><span class="browser-chrome__dot browser-chrome__dot--red"></span><span class="browser-chrome__dot browser-chrome__dot--yellow"></span><span class="browser-chrome__dot browser-chrome__dot--green"></span></div><img src="assets/gestion/dashboard.webp" alt="Tableau de bord Nexus Gestion : trésorerie, créances clients et liste À faire" width="1280" height="760" loading="lazy"></div>
-        </div>
-        <div class="product-card__body">
-          <p class="product-card__tag">Comptabilité</p>
-          <h3>Nexus Gestion</h3>
-          <p>La comptabilité de votre TPE, de la facture au bilan : factures conformes, rapprochement bancaire, TVA et FEC. Pensé pour les dirigeants qui ne sont pas comptables.</p>
-          <div class="mini-stats">
-            <div class="mini-stat"><strong>0 €</strong><span>pour les micro-entrepreneurs</span></div>
-            <div class="mini-stat"><strong>3 clics</strong><span>pour créer une facture</span></div>
-          </div>
-          <div class="product-card__foot">
-            <div class="btn-row" style="margin-top:0;">
-              <a href="nexus-gestion.html" class="btn btn--gold">Découvrir Nexus Gestion</a>
-              <a href="https://bertolis-dev.github.io/nexus-gestion/app/" target="_blank" rel="noopener" class="btn btn--outline-marine">Voir l'application ↗</a>
-            </div>
-          </div>
-        </div>
-      </article>
-    </div>
-  </section>
-
-  <section class="container band band--tight">
-    <div class="band-head band-head--wide">
-      <h2>Guides et tarifs</h2>
-    </div>
-    <div class="feature-grid">
-      <a href="offres.html" class="feature-card">
-        <h3>Offres et tarifs</h3>
-        <p>Toutes nos prestations et nos logiciels sur une page, avec le prix de départ de chacun.</p>
-        <span class="link-arrow">Voir les tarifs
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-        </span>
-      </a>
-      <a href="guide-facture-electronique.html" class="feature-card">
-        <h3>Facture électronique : ce qui change pour les TPE</h3>
-        <p>Les dates à retenir, qui est concerné et la marche à suivre, en cinq minutes de lecture.</p>
-        <span class="link-arrow">Lire le guide
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-        </span>
-      </a>
-      <a href="sur-mesure-ou-logiciel.html" class="feature-card">
-        <h3>Sur mesure ou logiciel du marché ?</h3>
-        <p>Les critères pour choisir, y compris les cas où un logiciel classique suffit.</p>
-        <span class="link-arrow">Lire le guide
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-        </span>
-      </a>
     </div>
   </section>
 
@@ -400,27 +261,21 @@
   </section>
   -->
 
-  <section class="container band band--tight">
-    <div class="band-head band-head--wide">
-      <h2>Questions fréquentes</h2>
-    </div>
+  <section class="container band home-section">
+    <h2 class="home-title">Questions fréquentes</h2>
     <div class="faq-list">
       <details class="faq-item"><summary>Combien de temps dure un projet d'application sur mesure ?</summary><p>Cela dépend de la complexité du besoin. Nous cadrons un calendrier réaliste dès la phase d'écoute, avant tout engagement, plutôt que d'annoncer un délai générique.</p></details>
       <details class="faq-item"><summary>Faut-il un service informatique en interne pour travailler avec vous ?</summary><p>Non, c'est même l'inverse : nous nous adressons en priorité aux entreprises et associations qui n'en ont pas.</p></details>
       <details class="faq-item"><summary>Assurez-vous une maintenance après la mise en service ?</summary><p>Oui. Notre méthode inclut un suivi dans la durée : ajustements et évolutions au fil des retours d'usage réel, pas seulement une livraison ponctuelle.</p></details>
       <details class="faq-item"><summary>Combien coûte un premier échange et un cadrage ?</summary><p>Le cadrage d'un projet est un atelier d'une demi-journée à 450 €, déduits du devis si le projet se poursuit. Tous nos tarifs sont sur la page <a href="offres.html">Offres et tarifs</a>.</p></details>
     </div>
-    <p style="margin-top:26px;"><a href="faq.html" class="link-arrow">Voir toutes les questions
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-    </a></p>
+    <p class="home-more"><a href="faq.html" class="home-link">Voir toutes les questions <span aria-hidden="true">›</span></a></p>
   </section>
 
-  <section class="band band--marine-darker cta-band">
-    <div class="container">
-      <div>
-        <h2>Dites-nous ce que vous voulez simplifier</h2>
-        <p class="cta-band__text">Un échange suffit pour savoir si nous pouvons vous aider, et à quel prix.</p>
-      </div>
+  <section class="photo-band home-end">
+    <img src="assets/photos/bandeau-bureau.webp" alt="" width="1800" height="771" loading="lazy">
+    <div class="photo-band__text">
+      <h2>Dites-nous ce que vous voulez simplifier.</h2>
       <a href="contact.html" class="btn btn--gold">Nous contacter</a>
     </div>
   </section>
@@ -481,6 +336,6 @@
   </div>
 </footer>
 
-<script src="js/main.js?v=33"></script>
+<script src="js/main.js?v=34"></script>
 </body>
 </html>

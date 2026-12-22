@@ -2,7 +2,7 @@ document.addEventListener("DOMContentLoaded", function () {
   initMobileNav();
   initFooterYear();
   initScrollReveal();
-  initFloatingContact();
+  initHeaderContact();
   initContactForm();
 });
 
@@ -83,44 +83,15 @@ function initScrollReveal() {
   els.forEach(function (el) { io.observe(el); });
 }
 
-function initFloatingContact() {
+function initHeaderContact() {
   if (location.pathname.indexOf("contact.html") !== -1) return;
+  var burger = document.querySelector(".site-header .hamburger");
+  if (!burger) return;
   var a = document.createElement("a");
   a.href = "contact.html";
-  a.className = "btn btn--gold mobile-contact-cta";
-  a.textContent = "Nous contacter";
-  document.body.appendChild(a);
-
-  var hero = document.querySelector(".hero-band");
-  var footer = document.querySelector(".site-footer");
-  if (!("IntersectionObserver" in window)) return;
-
-  var heroVisible = false;
-  var footerVisible = false;
-
-  function update() {
-    a.style.display = heroVisible || footerVisible ? "none" : "";
-  }
-
-  if (hero) {
-    new IntersectionObserver(
-      function (entries) {
-        heroVisible = entries[0].isIntersecting;
-        update();
-      },
-      { threshold: 0.2 }
-    ).observe(hero);
-  }
-
-  if (footer) {
-    new IntersectionObserver(
-      function (entries) {
-        footerVisible = entries[0].isIntersecting;
-        update();
-      },
-      { threshold: 0.01 }
-    ).observe(footer);
-  }
+  a.className = "btn btn--gold header-contact";
+  a.textContent = "Contact";
+  burger.parentNode.insertBefore(a, burger);
 }
 
 function initContactForm() {

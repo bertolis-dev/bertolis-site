@@ -46,7 +46,7 @@
   var base = (function () {
     var s = document.currentScript; return s ? s.src.replace(/js\/seasons\.js.*$/, '') : '';
   })();
-  var version = '?v=14';
+  var version = '?v=15';
   // Feuilles de style ajoutees par le parseur (document.write) : elles bloquent le premier affichage,
   // donc la page apparait directement habillee, sans decalage de mise en page.
   function css(nom) {
@@ -89,4 +89,12 @@
     document.body.appendChild(fx);
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', monter); else monter();
+})();
+
+/* Décorations discrètes : elles s'effacent dès que l'on fait défiler la page. */
+(function () {
+  var html = document.documentElement, attente = false;
+  function maj() { attente = false; html.classList.toggle('saison-defile', window.pageYOffset > 40); }
+  window.addEventListener('scroll', function () { if (!attente) { attente = true; window.requestAnimationFrame(maj); } }, { passive: true });
+  maj();
 })();

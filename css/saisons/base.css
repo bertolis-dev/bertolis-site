@@ -37,3 +37,7 @@ html.saison-sans-bandeau .saison-bandeau { display: none; }
 @keyframes saison-bat { from { background-position: 0 0; } to { background-position: -200% 0; } }
 @keyframes saison-flotte { from { transform: translateY(-8px); } to { transform: translateY(8px); } }
 @media (prefers-reduced-motion: reduce) { .saison .cta-band::before, .saison .cta-band::after { animation: none !important; } }
+
+/* au défilement, l'en-tête redevient sobre et les particules disparaissent */
+.saison .site-header::before, .saison .site-header::after, .saison .saison-fx { transition: opacity 0.35s ease; }
+.saison-defile .site-header::before, .saison-defile .site-header::after, .saison-defile .saison-fx { opacity: 0; }
